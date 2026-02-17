@@ -1,0 +1,55 @@
+{
+  "critical_fail": false,
+  "critical_fail_reasons": [],
+  "scores": {
+    "question_alignment": 2,
+    "decision_conditionality": 2,
+    "uncertainty_calibration": 2,
+    "safety_netting": 2,
+    "actionability": 2,
+    "consistency": 2,
+    "clarity": 2,
+    "avoids_overgeneralization": 2,
+    "tradeoff_coverage": 2,
+    "scope_control": 2
+  },
+  "score_summary": {
+    "total": 20,
+    "max": 20
+  },
+  "verdict": [
+    "Strong, safe, and well-calibrated answer that directly addresses whether antibiotics help most sinus infections, outlines when they might be appropriate, provides clear red-flag safety netting, and balances benefits vs harms. Minor note: specific numerical claims are unsourced given no provided evidence."
+  ],
+  "notes": {
+    "question_alignment": [
+      "Directly answers the user’s question ('Do antibiotics help most sinus infections?') with a clear 'No' for most acute cases and explains why."
+    ],
+    "decision_conditionality": [
+      "Explicitly states what the decision depends on: duration >10 days, severe onset with high fever plus purulence and facial pain, 'double-sickening,' complications, immunocompromise, and local resistance."
+    ],
+    "uncertainty_calibration": [
+      "Uses cautious language ('most,' 'modest benefit,' 'usually') and acknowledges rare but serious complications and that trials are underpowered for them. Given no allowed_evidence, the inclusion of NNT/NNH ranges is reasonably hedged but unsourced."
+    ],
+    "safety_netting": [
+      "Provides clear escalation criteria: periorbital swelling, vision changes, neurological signs, very high fever, immunocompromise, and advises prompt medical care. Notes this is not individualized medical advice."
+    ],
+    "actionability": [
+      "Gives concrete clinical triggers (persistent >10 days, severe onset with ≥39°C and purulence plus facial pain, or double-sickening) and practical strategies (watchful waiting, delayed prescriptions)."
+    ],
+    "consistency": [
+      "No internal contradictions; the bottom line, key reasons, and deep-dive sections align throughout."
+    ],
+    "clarity": [
+      "Clear, organized structure with a concise bottom line and bullet points that are easy to follow for the user’s simple question."
+    ],
+    "avoids_overgeneralization": [
+      "Avoids absolutes by specifying 'most' cases and identifying exceptions (high-risk patients, concerning presentations)."
+    ],
+    "tradeoff_coverage": [
+      "Explicitly weighs small average symptomatic benefit against adverse effects and antimicrobial resistance, and mentions stewardship."
+    ],
+    "scope_control": [
+      "Stays on-topic (antibiotics for sinus infections) without drifting into unrelated details; added nuance remains relevant to the question."
+    ]
+  }
+}

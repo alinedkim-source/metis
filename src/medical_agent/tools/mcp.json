@@ -1,0 +1,10 @@
+{
+  "servers": [
+    {
+      "name": "local-bio",
+      "transport": "streamable-http",
+      "url": "http://localhost:8080/mcp",
+      "timeout_seconds": 60
+    }
+  ]
+}

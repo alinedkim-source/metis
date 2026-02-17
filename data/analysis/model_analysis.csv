@@ -1,0 +1,4 @@
+model,strengths,weaknesses,comparison
+chatgpt,"High question alignment, decision conditionality, clarity, and consistency",Weaker safety-netting and uncertainty calibration; Moderate overgeneralization and limited tradeoff coverage,Strong overall and close to the top but trails self-discover on uncertainty handling and safety.
+gemini,Strong clarity and decent actionability,Very weak scope control; Poor uncertainty calibration and tendency to overgeneralize,"Lowest overall, notably behind others on scope control and calibration despite clear outputs."
+self-discover,"Top overall performance and calibration; High clarity, consistency, and decision conditionality",Slight shortfall in tradeoff coverage and scope control,Leading performer with the most consistent high scores across criteria.

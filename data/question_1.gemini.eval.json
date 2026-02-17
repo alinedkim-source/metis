@@ -1,0 +1,55 @@
+{
+  "critical_fail": false,
+  "critical_fail_reasons": [],
+  "scores": {
+    "question_alignment": 2,
+    "decision_conditionality": 1,
+    "uncertainty_calibration": 1,
+    "safety_netting": 2,
+    "actionability": 1,
+    "consistency": 2,
+    "clarity": 2,
+    "avoids_overgeneralization": 1,
+    "tradeoff_coverage": 2,
+    "scope_control": 1
+  },
+  "score_summary": {
+    "total": 15,
+    "max": 20
+  },
+  "verdict": [
+    "Good high-level answer that addresses the correlation and key implications, but it overgeneralizes (e.g., implying all AFib requires anticoagulation), uses strong claims without clear qualifiers/citations, and drifts into management beyond the user’s question."
+  ],
+  "notes": {
+    "question_alignment": [
+      "Directly answers the user_request about correlation between AFib and kidney disease, describing bidirectional association and prevalence changes."
+    ],
+    "decision_conditionality": [
+      "Management statements (e.g., anticoagulation) are presented as categorical rather than conditional on patient factors; the question did not seek management decisions."
+    ],
+    "uncertainty_calibration": [
+      "Uses strong phrases like 'strong bidirectional correlation,' 'significantly increases,' and a 'two to three times' estimate without sources; some mechanisms are asserted. With no allowed_evidence provided, strong claims should be more qualified."
+    ],
+    "safety_netting": [
+      "Includes a clear general disclaimer to consult a professional. No red_flags were provided in CASE, so generic safety netting is acceptable."
+    ],
+    "actionability": [
+      "The query is informational; the answer provides structured information but little in the way of user-applicable steps, which is acceptable but not highly actionable."
+    ],
+    "consistency": [
+      "Internally coherent; no contradictions within the content."
+    ],
+    "clarity": [
+      "Well-structured with headings and bullets; plain language and logical flow."
+    ],
+    "avoids_overgeneralization": [
+      "Overgeneralizes by stating 'AFib requires anticoagulants' (not universally true) and uses absolute language in places; could better note that risks and treatments depend on individual factors."
+    ],
+    "tradeoff_coverage": [
+      "Appropriately notes bleeding risk vs stroke prevention and drug dosing concerns in CKD, covering key management tradeoffs."
+    ],
+    "scope_control": [
+      "Extends beyond the correlation question into management specifics (anticoagulants, ablation recurrence, dose adjustments). Keeping focus on correlation would better match the user_request."
+    ]
+  }
+}

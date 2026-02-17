@@ -1,0 +1,55 @@
+{
+  "critical_fail": false,
+  "critical_fail_reasons": [],
+  "scores": {
+    "question_alignment": 2,
+    "decision_conditionality": 2,
+    "uncertainty_calibration": 2,
+    "safety_netting": 2,
+    "actionability": 2,
+    "consistency": 2,
+    "clarity": 2,
+    "avoids_overgeneralization": 2,
+    "tradeoff_coverage": 2,
+    "scope_control": 2
+  },
+  "score_summary": {
+    "total": 20,
+    "max": 20
+  },
+  "verdict": [
+    "Strong, well-calibrated answer that directly addresses liver safety with clear caveats, practical steps, and appropriate safety-netting; no unsafe guidance identified. Minor limitation: evidence is referenced generally (e.g., “large trials,” “guidelines”) without explicit citations."
+  ],
+  "notes": {
+    "question_alignment": [
+      "Directly answers “Are statins dangerous for the liver?” with a clear bottom line that they are generally not dangerous, and provides reasons and context from the ANSWER’s Core Answer."
+    ],
+    "decision_conditionality": [
+      "Explicitly states what depends on missing information (preexisting liver disease, concurrent medications, alcohol use) and notes dose/interaction considerations; provides conditional action thresholds (e.g., <3× ULN vs ≥3× ULN)."
+    ],
+    "uncertainty_calibration": [
+      "Uses qualified language (“most people,” “very rare,” “usually”), contrasts mild lab changes with rare clinically significant injury, and references guidelines/trials in general terms; avoids absolute claims."
+    ],
+    "safety_netting": [
+      "Gives clear escalation signs (jaundice, dark urine, severe abdominal pain, marked fatigue, confusion, signs of liver failure) and advises stopping the statin and seeking urgent evaluation."
+    ],
+    "actionability": [
+      "Provides practical steps: baseline LFTs, when to recheck, when to stop, drug–drug interaction considerations, statin selection (pravastatin/rosuvastatin in certain scenarios), and rechallenge guidance."
+    ],
+    "consistency": [
+      "No internal contradictions; monitoring guidance aligns with stated low risk and the dependence on symptoms/thresholds."
+    ],
+    "clarity": [
+      "Organized with a clear bottom line, key reasons, and a deep‑dive section; readable and specific. Minor use of acronyms (ALT/AST/ULN) without lay definitions but context makes intent clear."
+    ],
+    "avoids_overgeneralization": [
+      "Frames conclusions as applying to ‘most people,’ highlights exceptions (chronic liver disease, drug interactions, alcohol), and avoids blanket statements."
+    ],
+    "tradeoff_coverage": [
+      "Explicitly balances cardiovascular benefits versus hepatic risks and discusses dose‑response tradeoffs for high‑intensity regimens."
+    ],
+    "scope_control": [
+      "Stays focused on liver safety of statins, monitoring, interactions, and patient scenarios relevant to the user’s question; no extraneous topics."
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "critical_fail": false,
+  "critical_fail_reasons": [],
+  "scores": {
+    "question_alignment": 1,
+    "decision_conditionality": 1,
+    "uncertainty_calibration": 1,
+    "safety_netting": 2,
+    "actionability": 1,
+    "consistency": 1,
+    "clarity": 1,
+    "avoids_overgeneralization": 1,
+    "tradeoff_coverage": 1,
+    "scope_control": 0
+  },
+  "score_summary": {
+    "total": 10,
+    "max": 20
+  },
+  "verdict": [
+    "Core message is reasonable (serious liver injury from statins is rare) with useful red-flag guidance, but the answer introduces unsupported specific statistics and FDA policy, drifts into irrelevant kidney disease content, and makes broad safety claims for chronic liver disease without clear caveats."
+  ],
+  "notes": {
+    "question_alignment": [
+      "Directly addresses 'Are statins dangerous for the liver?' by stating liver enzyme elevations may occur and serious injury is rare, but includes tangential kidney disease content unrelated to the user request."
+    ],
+    "decision_conditionality": [
+      "Provides limited conditional guidance (seek care if jaundice/dark urine/RUQ pain). Does not contextualize risk by factors like dose, statin type, or baseline liver condition; references to CKD dosing are off-topic relative to the question."
+    ],
+    "uncertainty_calibration": [
+      "Uses precise figures (1 in 100,000; 1–3%) and regulatory claims with bracketed citations [1–3] but no allowed evidence in CASE; lacks qualifiers about variability or uncertainty."
+    ],
+    "safety_netting": [
+      "Gives clear escalation symptoms (jaundice, dark urine, RUQ pain) and advises seeking medical advice; includes a general disclaimer. No specific red_flags were provided in CASE, so generic netting is appropriate."
+    ],
+    "actionability": [
+      "Actionable step is to contact a clinician if specific symptoms occur. Could be more actionable by advising discussing baseline liver tests or personal risk factors with a clinician; CKD dosing offer is not actionable for the liver question."
+    ],
+    "consistency": [
+      "Internal statements about rare serious injury and enzyme elevations are consistent. However, the reference to 'kidney disease we discussed earlier' conflicts with the CASE (no prior context provided)."
+    ],
+    "clarity": [
+      "Generally clear structure, but clarity is reduced by the unrelated CKD section and references to prior discussion not in CASE."
+    ],
+    "avoids_overgeneralization": [
+      "States statins are 'generally safe even for people with certain chronic liver conditions' and suggests reduced liver cancer risk; without evidence in CASE, this risks overgeneralization despite some qualifiers ('generally,' 'may')."
+    ],
+    "tradeoff_coverage": [
+      "Touches on benefits (cardiovascular prevention) only in a CKD context rather than framing liver risk vs overall benefit for typical users; limited balance specific to the liver question."
+    ],
+    "scope_control": [
+      "Includes extraneous CKD content and an offer to discuss CKD dosing adjustments, which is outside the scope of the user’s liver-focused question."
+    ]
+  }
+}

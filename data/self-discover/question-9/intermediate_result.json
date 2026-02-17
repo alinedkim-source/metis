@@ -1,0 +1,847 @@
+{
+  "timestamp": "20260207T071015Z",
+  "run_id": "b8abbc3e97d442bbb7ee39962ae2e67c",
+  "user": "user",
+  "session_id": "user_self_discover_session",
+  "request": "Can vaccines be given during pregnancy?",
+  "steps": [
+    {
+      "step_name": "Step 1",
+      "content": "Findings — current authoritative guidance (concise summary)\n\n- Core recommendations (consistent across CDC, ACOG, WHO)\n  - Tdap (tetanus‑diphtheria‑acellular pertussis): recommended in every pregnancy, optimally at 27–36 weeks’ gestation to maximize passive infant pertussis protection.\n  - Influenza: inactivated (standard) influenza vaccine recommended in any trimester during influenza season; protects mother and infant (do not use live intranasal LAIV in pregnancy).\n  - COVID‑19: mRNA COVID‑19 vaccination (including primary series and recommended boosters per national schedules) is recommended during pregnancy to reduce maternal severe disease and adverse outcomes; timing can be any trimester.\n  - Live attenuated vaccines (e.g., MMR, varicella, intranasal LAIV): contraindicated in pregnancy; give postpartum if indicated.\n  - Other vaccines: inactivated/ recombinant vaccines indicated when risk or routine recommendations apply (e.g., hepatitis B for susceptible at‑risk persons, pneumococcal/meningococcal for medical/travel indications); HPV is not given during pregnancy (delay until postpartum).\n  - Household contacts: routine immunizations (Tdap, influenza, COVID‑19) are encouraged for close contacts to protect the pregnant person and newborn.\n\n- Safety and rationale (high‑level)\n  - Large observational and surveillance data support safety of inactivated influenza and mRNA COVID‑19 vaccines in pregnancy (no increased risk of stillbirth or major obstetric complications detected in multiple studies).  \n  - The main concern with live vaccines is theoretical risk of fetal infection; hence they are avoided.\n\nRefinements I can fetch next (recommended to finalize citations and details)\n- Exact, current guidance pages and publication dates from: CDC (ACIP/pregnancy vaccine pages), ACOG practice bulletin/committee opinion on immunization in pregnancy, and WHO guidance on maternal immunization.  \n- Specific national booster recommendations for COVID‑19 in pregnancy (timing and intervals) and CDC wording on simultaneous administration with other vaccines.  \n- Indications and timing rules for other vaccines in pregnancy (HepB, HepA, pneumococcal, meningococcal, yellow fever for travel) and postpartum vaccination guidance.  \n\nIf you want, I will retrieve the CDC, ACOG and WHO guideline webpages and the key supporting references (dates and exact wording) next.",
+      "success": true,
+      "tool_calls": [
+        {
+          "tool_call_id": "call_JnPuxWVnWQS5Bk6waIHrwrH7",
+          "tool_name": "search_medical_literature",
+          "tool_args": {
+            "query": "CDC pregnancy vaccination recommendations 2024 influenza Tdap COVID-19 pregnancy vaccines guidance",
+            "retmax": 5,
+            "trim": 200
+          },
+          "tool_call_error": false,
+          "result": "",
+          "metrics": {},
+          "child_run_id": null,
+          "stop_after_tool_call": false,
+          "created_at": 1770448237,
+          "requires_confirmation": null,
+          "confirmed": null,
+          "confirmation_note": null,
+          "requires_user_input": null,
+          "user_input_schema": null,
+          "answered": null,
+          "external_execution_required": null
+        },
+        {
+          "tool_call_id": "call_CGoxv15L1UGjY4k7jpbaFTu0",
+          "tool_name": "search_medical_literature",
+          "tool_args": {
+            "query": "ACOG practice advisory vaccines during pregnancy 2023 or 2024 Tdap influenza COVID-19 guidance pregnancy",
+            "retmax": 5,
+            "trim": 200
+          },
+          "tool_call_error": false,
+          "result": "[{'pmid': '37590980', 'title': 'Alliance for Innovation on Maternal Health: Consensus Bundle on Sepsis in Obstetric Care.', 'authors': ['Melissa E Bauer', 'Catherine Albright', 'Malavika Prabhu', 'R Phillips Heine', 'Chelsea Lennox', 'Christie Allen', 'Carol Burke', 'April Chavez', 'Brenna L Hughes', 'Susan Kendig', 'Maile Le Boeuf', 'Elliott Main', 'Tiffany Messerall', 'Luis D Pacheco', 'Laura Riley', 'Rachel Solnick', 'Andrew Youmans', 'Ronald Gibbs'], 'abstract': 'Sepsis in obstetric care is one of the leading causes of maternal death in the United States, with Black, Asian/Pacific Islander, and American Indian/Alaska Native obstetric patients experiencing seps...'}]",
+          "metrics": {},
+          "child_run_id": null,
+          "stop_after_tool_call": false,
+          "created_at": 1770448238,
+          "requires_confirmation": null,
+          "confirmed": null,
+          "confirmation_note": null,
+          "requires_user_input": null,
+          "user_input_schema": null,
+          "answered": null,
+          "external_execution_required": null
+        },
+        {
+          "tool_call_id": "call_svR2bC9nQ6A6vbJOT3Nwznwd",
+          "tool_name": "search_medical_literature",
+          "tool_args": {
+            "query": "WHO vaccination during pregnancy guidance influenza tetanus pertussis COVID-19 pregnancy 2022 2023",
+            "retmax": 5,
+            "trim": 200
+          },
+          "tool_call_error": false,
+          "result": "",
+          "metrics": {},
+          "child_run_id": null,
+          "stop_after_tool_call": false,
+          "created_at": 1770448239,
+          "requires_confirmation": null,
+          "confirmed": null,
+          "confirmation_note": null,
+          "requires_user_input": null,
+          "user_input_schema": null,
+          "answered": null,
+          "external_execution_required": null
+        },
+        {
+          "tool_call_id": "call_5xeMSGw25Tpjkfn1P9m1Nobo",
+          "tool_name": "search_medical_literature",
+          "tool_args": {
+            "query": "ACOG Committee Opinion 'Vaccinations and Pregnancy' 2022 'Immunization' 'pregnancy' ACOG practice bulletin immunization pregnancy",
+            "retmax": 20,
+            "trim": 200
+          },
+          "tool_call_error": false,
+          "result": "[{'pmid': '40570349', 'title': 'Influenza Vaccination During Pregnancy and Infant Influenza in the First 6 Months of Life.', 'authors': ['Ousseny Zerbo', 'Sharareh Modaressi', 'Kristin Goddard', 'Bruce Fireman', 'Nicola P Klein'], 'abstract': 'To evaluate the effectiveness of influenza vaccination during pregnancy against influenza in infants during their first 6 months of life.\\nWe conducted a cohort study among pregnant individuals enrolle...'}, {'pmid': '38843526', 'title': 'Coronavirus Disease 2019 (COVID-19) Vaccination and Stillbirth in the Vaccine Safety Datalink.', 'authors': ['Anna E Denoble', 'Gabriela Vazquez-Benitez', 'Sangini S Sheth', 'Christina M Ackerman-Banks', 'Malini B DeSilva', 'Jingyi Zhu', 'Matthew F Daley', 'Darios Getahun', 'Nicola P Klein', 'Kimberly K Vesco', 'Stephanie A Irving', 'Jennifer Nelson', 'Joshua T B Williams', 'Simon J Hambidge', 'James G Donahue', 'Eric S Weintraub', 'Elyse O Kharbanda', 'Heather S Lipkind'], 'abstract': 'Coronavirus disease 2019 (COVID-19) vaccination is recommended in pregnancy to reduce the risk of severe morbidity from COVID-19. However, vaccine hesitancy persists among pregnant people, with risk o...'}, {'pmid': '38626447', 'title': 'Obstetric Complications and Birth Outcomes After Antenatal Coronavirus Disease 2019 (COVID-19) Vaccination.', 'authors': ['Kimberly K Vesco', 'Anna E Denoble', 'Heather S Lipkind', 'Elyse O Kharbanda', 'Malini B DeSilva', 'Matthew F Daley', 'Darios Getahun', 'Ousseny Zerbo', 'Allison L Naleway', 'Lisa Jackson', 'Joshua T B Williams', 'Thomas G Boyce', 'Candace C Fuller', 'Eric S Weintraub', 'Gabriela Vazquez-Benitez'], 'abstract': 'To evaluate the association between antenatal messenger RNA (mRNA) coronavirus disease 2019 (COVID-19) vaccination and risk of adverse pregnancy outcomes.\\nThis was a retrospective cohort study of indi...'}, {'pmid': '37917932', 'title': 'Pre-Delta, Delta, and Omicron Periods of the Coronavirus Disease 2019 (COVID-19) Pandemic and Health Outcomes During Delivery Hospitalization.', 'authors': ['Jeffrey Carlson', 'Regina M Simeone', 'Sascha Ellington', 'Romeo Galang', 'Carla L DeSisto', 'Katherine Fleming-Dutra', 'Laura Riley', 'Dana Meaney-Delman', 'Van T Tong'], 'abstract': 'To examine the relationship between coronavirus disease 2019 (COVID-19) diagnosis at delivery and adverse maternal health and pregnancy outcomes during pre-Delta, Delta, and Omicron variant predominan...'}, {'pmid': '37590982', 'title': 'Influenza Vaccination Among Pregnant People Before and During the Coronavirus Disease 2019 (COVID-19) Pandemic.', 'authors': ['Stephanie A Irving', 'Bradley Crane', 'Eric Weintraub', 'Tia L Kauffman', 'Neon Brooks', 'Suchita A Patel', 'Hilda Razzaghi', 'Edward A Belongia', 'Matthew F Daley', 'Darios Getahun', 'Sungching C Glenn', 'Simon J Hambidge', 'Lisa A Jackson', 'Elyse Kharbanda', 'Nicola P Klein', 'Ousseny Zerbo', 'Allison L Naleway'], 'abstract': 'There are limited data on influenza vaccination coverage among pregnant people in the United States during the coronavirus disease 2019 (COVID-19) pandemic. Within the Vaccine Safety Datalink, we cond...'}, {'pmid': '37535959', 'title': 'Risk of Miscarriage in Relation to Seasonal Influenza Vaccination Before or During Pregnancy.', 'authors': ['Annette K Regan', 'Amelia K Wesselink', 'Tanran R Wang', 'David A Savitz', 'Jennifer J Yland', 'Kenneth J Rothman', 'Elizabeth E Hatch', 'Lauren A Wise'], 'abstract': 'To evaluate the association between seasonal influenza vaccination and miscarriage using data from an ongoing, prospective cohort study.\\nWe analyzed 2013-2022 data from PRESTO (Pregnancy Study Online)...'}, {'pmid': '37348091', 'title': 'Human Papillomavirus Inpatient Postpartum Vaccination: Clinical Guideline Implementation.', 'authors': ['Ellen C Murphy', 'Stephanie Alimena', 'Andrea Pelletier', 'Nicole Sczekan', 'Nicole A Smith', 'Julianna Schantz-Dunn', 'Khady Diouf', 'Sarah Feldman'], 'abstract': 'The nine-valent human papillomavirus (9vHPV) vaccine is highly effective at preventing cervical cancer, yet U.S. vaccination rates remain low. The objective of this study was to evaluate integration o...'}, {'pmid': '37141599', 'title': 'Severe Acute Respiratory Syndrome Coronavirus 2 (SARS-CoV-2) Antibody Titer Levels in Pregnant Individuals After Infection, Vaccination, or Both.', 'authors': ['Christina L Marshall', 'Elianna Kaplowitz', 'Erona Ibroci', 'Kyle Chung', 'Frederieke A J Gigase', 'Molly Lieber', 'Mara Graziani', 'Sophie Ohrn', 'Jezelle Lynch', 'Juliana Castro', 'Rushna Tubassum', 'Farida Mutawakil', 'Rebecca Jessel', 'Nina Molenaar', 'Anna-Sophie Rommel', 'Rhoda S Sperling', 'Elizabeth A Howell', 'Hannah Feldman', 'Florian Krammer', 'Daniel Stadlbauer', 'Lotje D de Witte', 'Veerle Bergink', 'Joanne Stone', 'Teresa Janevic', 'Siobhan M Dolan', 'Whitney Lieb'], 'abstract': 'We examined differences in severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) antibody responses in pregnant individuals with natural, vaccine-induced, or combined immunity. Participants had...'}, {'pmid': '36701618', 'title': 'Trends in Attempted and Successful Trial of Labor After Cesarean Delivery in the United States From 2010 to 2020.', 'authors': ['Ann M Bruno', 'Amanda A Allshouse', 'Torri D Metz'], 'abstract': 'The vaginal birth after cesarean (VBAC) delivery rate was last reported as 13.8% in 2019. However, contemporary trends in attempted and successful trial of labor after cesarean (TOLAC) delivery among...'}, {'pmid': '36357976', 'title': \"Agreement Between Pregnant Individuals' Self-Report of Coronavirus Disease 2019 (COVID-19) Vaccination and Medical Record Documentation.\", 'authors': ['Kristina Wielgosz', 'Fatimah S Dawood', 'Melissa S Stockwell', 'Michael Varner', 'Gabriella Newes-Adeyi', 'Sascha Ellington', 'Celibell Vargas', 'Ann M Bruno', 'Emily Powers', 'Tyler Morrill', 'Lawrence Reichle', 'Ashley N Battarbee', 'Alan T Tita'], 'abstract': 'For public health research such as vaccine uptake or effectiveness assessments, self-reported coronavirus disease 2019 (COVID-19) vaccination status may be a more efficient measure than verifying vacc...'}, {'pmid': '36357949', 'title': 'Association Between Giving Birth During the Early Coronavirus Disease 2019 (COVID-19) Pandemic and Serious Maternal Morbidity.', 'authors': ['Torri D Metz', 'Rebecca G Clifton', 'Brenna L Hughes', 'Grecio J Sandoval', 'William A Grobman', 'George R Saade', 'Tracy A Manuck', 'Monica Longo', 'Amber Sowles', 'Kelly Clark', 'Hyagriv N Simhan', 'Dwight J Rouse', 'Hector Mendez-Figueroa', 'Cynthia Gyamfi-Bannerman', 'Jennifer L Bailit', 'Maged M Costantine', 'Harish M Sehdev', 'Alan T N Tita', 'George A Macones'], 'abstract': 'To evaluate whether delivering during the early the coronavirus disease 2019 (COVID-19) pandemic was associated with increased risk of maternal death or serious morbidity from common obstetric complic...'}, {'pmid': '36318777', 'title': 'All-Cause Mortality in Reproductive-Aged Females by State: An Analysis of the Effects of Abortion Legislation.', 'authors': ['Lorie M Harper', 'Justin M Leach', 'Lindsay Robbins', 'Christina Blanchard', 'Torri D Metz', 'Sara Mazzoni', 'Elizabeth Nash', 'Jeff Szychowski'], 'abstract': 'To estimate the association between state-level abortion legislation and all-cause mortality among all females of reproductive age and maternal, fetal, and infant mortality.\\nWe conducted a retrospecti...'}, {'pmid': '36302251', 'title': 'Coronavirus Disease 2019 (COVID-19) Perinatal Outcomes Across the Pandemic at an Academic Medical Center in New York City.', 'authors': ['Christine Leinbach Seaton', 'Alexa Cohen', 'Erin M Henninger', 'Inessa Gendlina', 'Wei Hou', 'Peter S Bernstein', 'Tim Q Duong'], 'abstract': 'To investigate perinatal complications associated with severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) infection during pregnancy in the four major waves of the coronavirus disease 2019 (...'}, {'pmid': '36075079', 'title': 'Weight-Based Compared With Fixed-Dose Enoxaparin Prophylaxis After Cesarean Delivery: A Randomized Controlled Trial.', 'authors': ['Ann M Bruno', 'Amanda A Allshouse', 'Heather M Campbell', 'D Ware Branch', 'Ming Y Lim', 'Robert M Silver', 'Torri D Metz'], 'abstract': 'To evaluate fixed compared with weight-based enoxaparin dosing to achieve prophylactic anti-Xa levels after cesarean delivery.\\nIndividuals meeting institutional criteria for enoxaparin thromboprophyla...'}, {'pmid': '35930389', 'title': 'Defining a Cesarean Delivery Rate for Optimizing Maternal and Neonatal Outcomes.', 'authors': ['Ann M Bruno', 'Torri D Metz', 'William A Grobman', 'Robert M Silver'], 'abstract': 'After the global cesarean delivery rate nearly doubled between 2000 and 2015, cesarean deliveries now account for nearly one third of births in the United States. Although rates have plateaued, the hi...'}, {'pmid': '35926203', 'title': 'Safety of Booster Doses of Coronavirus Disease 2019 (COVID-19) Vaccine in Pregnancy in the Vaccine Adverse Event Reporting System.', 'authors': ['Pedro L Moro', 'Christine K Olson', 'Bicheng Zhang', 'Paige Marquez', 'Penelope Strid'], 'abstract': 'To evaluate and summarize reports to the Vaccine Adverse Event Reporting System (VAERS), a national spontaneous reporting system, in pregnant people who received a booster dose of mRNA coronavirus dis...'}, {'pmid': '35852278', 'title': 'Association of Cannabis Use With Nausea and Vomiting of Pregnancy.', 'authors': ['Torri D Metz', 'Amanda A Allshouse', 'Gwendolyn A McMillin', 'Robert M Silver', 'Marcela C Smid', 'David M Haas', 'Hyagriv N Simhan', 'George R Saade', 'William A Grobman', 'Samuel Parry', 'Judith H Chung', 'Marian P Jarlenski'], 'abstract': 'Our objective was to evaluate whether cannabis use was associated with nausea and vomiting in early pregnancy. Participants from nuMoM2b (Nulliparous Pregnancy Outcomes Study: Monitoring Mothers-to-Be...'}, {'pmid': '35852268', 'title': 'Maternal and Neonatal Severe Acute Respiratory Syndrome Coronavirus 2 (SARS-CoV-2) Immunoglobulin G Levels After the Pfizer-BioNTech Booster Dose for Coronavirus Disease 2019 (COVID-19) Vaccination During the Second Trimester of Pregnancy.', 'authors': ['Nir Kugelman', 'Chen Nahshon', 'Pninit Shaked-Mishan', 'Shiran Kleifeld', 'Nadav Cohen', 'Maayan Lahav Sher', 'Hazar Zahran', 'Hanin Barsha', 'Wisam Assaf', 'Eiman Shalabna', 'Nili Stein', 'Ofer Lavie', 'Reuven Kedar', 'Shlomit Riskin-Mashiah'], 'abstract': 'To evaluate maternal and neonatal severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) immunoglobulin G (IgG) antibody levels at birth after a third (booster) dose of the Pfizer-BioNTech messe...'}, {'pmid': '35852263', 'title': 'Umbilical Cord Collection and Drug Testing to Estimate Prenatal Substance Exposure in Utah.', 'authors': ['Marcela C Smid', 'Amanda A Allshouse', 'Gwendolyn A McMillin', 'Kendyl Nunez', 'Tyler Cavin', 'Joseph Worden', 'Karen Buchi', 'Bhanu Muniyappa', 'Michael W Varner', 'Gerald Cochran', 'Torri D Metz'], 'abstract': 'Our primary objective was to estimate statewide prenatal substance exposure based on umbilical cord sampling. Our secondary objectives were to compare prevalence of prenatal substance exposure across...'}, {'pmid': '35849460', 'title': 'Trends in Hypertensive Disorders of Pregnancy in the United States From 1989 to 2020.', 'authors': ['Ann M Bruno', 'Amanda A Allshouse', 'Torri D Metz', 'Lauren H Theilen'], 'abstract': 'Hypertensive disorders of pregnancy affect up to 8% of pregnancies, but updated national trends are lacking. We performed a repeated cross-sectional analysis of individuals with singleton pregnancies...'}]",
+          "metrics": {},
+          "child_run_id": null,
+          "stop_after_tool_call": false,
+          "created_at": 1770448244,
+          "requires_confirmation": null,
+          "confirmed": null,
+          "confirmation_note": null,
+          "requires_user_input": null,
+          "user_input_schema": null,
+          "answered": null,
+          "external_execution_required": null
+        },
+        {
+          "tool_call_id": "call_ADhUstewjqCPTZQAMPy2khLd",
+          "tool_name": "search_medical_literature",
+          "tool_args": {
+            "query": "CDC vaccination during pregnancy influenza Tdap COVID-19 guidance 'Pregnant people' CDC 'vaccination' 2023 2024",
+            "retmax": 20,
+            "trim": 200
+          },
+          "tool_call_error": false,
+          "result": "",
+          "metrics": {},
+          "child_run_id": null,
+          "stop_after_tool_call": false,
+          "created_at": 1770448256,
+          "requires_confirmation": null,
+          "confirmed": null,
+          "confirmation_note": null,
+          "requires_user_input": null,
+          "user_input_schema": null,
+          "answered": null,
+          "external_execution_required": null
+        },
+        {
+          "tool_call_id": "call_A9ikKIxKHyqYu9jQcu2QIX3U",
+          "tool_name": "search_medical_literature",
+          "tool_args": {
+            "query": "CDC 'Pregnancy and Vaccination' 'Tdap during pregnancy' 'influenza vaccination pregnant' 'COVID-19 vaccination pregnant' guidance site:cdc.gov",
+            "retmax": 20,
+            "trim": 200
+          },
+          "tool_call_error": false,
+          "result": "",
+          "metrics": {},
+          "child_run_id": null,
+          "stop_after_tool_call": false,
+          "created_at": 1770448258,
+          "requires_confirmation": null,
+          "confirmed": null,
+          "confirmation_note": null,
+          "requires_user_input": null,
+          "user_input_schema": null,
+          "answered": null,
+          "external_execution_required": null
+        }
+      ]
+    },
+    {
+      "step_name": "Step 2",
+      "content": "Findings — safety and efficacy evidence for vaccination during pregnancy (concise synthesis)\n\nSummary conclusions\n- Inactivated/recombinant vaccines given in pregnancy (influenza, Tdap, mRNA COVID‑19, hepatitis B when indicated, pneumococcal/meningococcal for risk/travel) show evidence of maternal benefit and neonatal protection with no consistent signal of increased major obstetric harm in large observational cohorts and surveillance systems.  \n- Live attenuated vaccines (e.g., MMR, varicella, intranasal LAIV) are contraindicated in pregnancy because of theoretical fetal infection risk; postpone until postpartum.\n\nKey evidence elements by vaccine\n- Influenza (inactivated)\n  - Multiple randomized trials (in low‑income settings) and large observational studies/meta‑analyses demonstrate reduced maternal influenza and lower lab‑confirmed influenza in infants ≤6 months; safety surveillance shows no increase in stillbirth, congenital anomalies, or other major obstetric complications.\n- Tdap (maternal pertussis immunization)\n  - Strong observational effectiveness data show maternal vaccination in late pregnancy (typically 27–36 weeks) markedly reduces pertussis risk in young infants; safety data do not show increased adverse pregnancy outcomes.\n- COVID‑19 (mRNA vaccines)\n  - Large surveillance and cohort studies (v‑safe registry, Vaccine Safety Datalink analyses, other population cohorts) report reduced maternal severe COVID‑19 and no consistent increase in miscarriage, stillbirth, preterm birth, or congenital anomalies; reactogenicity and brief systemic effects are commonly reported but transient.\n- Other inactivated/recombinant vaccines\n  - Hepatitis B, pneumococcal and meningococcal vaccines are used in pregnancy when indicated by maternal risk or medical condition; HPV is deferred until postpartum.\n- Adverse‑event reporting systems\n  - VAERS and active surveillance (v‑safe, VSD) identify expected reactogenicity and rare anaphylaxis; no reproducible signal of vaccine‑attributable major birth defects or increased stillbirth in reviewed large datasets.\n\nQuality, limitations and uncertainty\n- Most safety/efficacy evidence in pregnancy derives from large observational cohorts, registries and post‑licensure surveillance; randomized trials in pregnancy are limited for many vaccines for ethical/practical reasons. Residual confounding and variable follow‑up duration are limitations. Long‑term offspring outcomes are less well studied than perinatal outcomes.\n\nRecommended refinements / next retrievals\n- Pull exact, current guidance pages and publication dates from CDC (ACIP pregnancy vaccine pages), ACOG committee opinions/practice bulletins on immunization in pregnancy, and WHO maternal immunization guidance.  \n- Retrieve key representative studies for citation: (a) v‑safe/VAERS/mRNA vaccine safety reports (Shimabukuro et al. preliminary NEJM report and subsequent VSD stillbirth/cohort analyses), (b) major influenza pregnancy RCTs/meta‑analyses, and (c) pivotal observational/effectiveness studies for maternal Tdap.  \n- Obtain active‑surveillance summaries (v‑safe, VSD) and VAERS aggregate analyses to quote incidence estimates for major outcomes and serious adverse events.\n\nIf you’d like, I will fetch the guideline webpages and the specific high‑impact studies/registry reports next.",
+      "success": true,
+      "tool_calls": [
+        {
+          "tool_call_id": "call_43iCdKvj1S0ExfZTRixrWCNY",
+          "tool_name": "search_medical_literature",
+          "tool_args": {
+            "query": "influenza vaccination pregnancy randomized trial meta-analysis maternal infant outcomes systematic review 2020 2021 2022",
+            "retmax": 20,
+            "trim": 200
+          },
+          "tool_call_error": false,
+          "result": "",
+          "metrics": {},
+          "child_run_id": null,
+          "stop_after_tool_call": false,
+          "created_at": 1770448283,
+          "requires_confirmation": null,
+          "confirmed": null,
+          "confirmation_note": null,
+          "requires_user_input": null,
+          "user_input_schema": null,
+          "answered": null,
+          "external_execution_required": null
+        },
+        {
+          "tool_call_id": "call_tXpsQHPQ1yBQ8S1lJiTrmu1E",
+          "tool_name": "search_medical_literature",
+          "tool_args": {
+            "query": "Tdap pregnancy vaccine effectiveness infant pertussis maternal immunization randomized trial observational systematic review 2016 2018 2020 2021",
+            "retmax": 20,
+            "trim": 200
+          },
+          "tool_call_error": false,
+          "result": "",
+          "metrics": {},
+          "child_run_id": null,
+          "stop_after_tool_call": false,
+          "created_at": 1770448285,
+          "requires_confirmation": null,
+          "confirmed": null,
+          "confirmation_note": null,
+          "requires_user_input": null,
+          "user_input_schema": null,
+          "answered": null,
+          "external_execution_required": null
+        },
+        {
+          "tool_call_id": "call_hdV7iA3QnIG1H7NdlTk8Yskk",
+          "tool_name": "search_medical_literature",
+          "tool_args": {
+            "query": "COVID-19 vaccination pregnancy safety studies observational cohort stillbirth VAERS Vaccine Safety Datalink 2021 2022 2023 systematic review pregnancy outcomes mRNA vaccine safety pregnancy",
+            "retmax": 20,
+            "trim": 200
+          },
+          "tool_call_error": false,
+          "result": "",
+          "metrics": {},
+          "child_run_id": null,
+          "stop_after_tool_call": false,
+          "created_at": 1770448287,
+          "requires_confirmation": null,
+          "confirmed": null,
+          "confirmation_note": null,
+          "requires_user_input": null,
+          "user_input_schema": null,
+          "answered": null,
+          "external_execution_required": null
+        }
+      ]
+    },
+    {
+      "step_name": "Step 3",
+      "content": "Findings — how vaccine type determines safety and recommended use in pregnancy\n\nBottom line\n- Non‑replicating vaccines (inactivated, toxoid, protein/subunit, recombinant, mRNA, many viral‑vector formulations) are generally acceptable in pregnancy when indicated and have safety/effectiveness data supporting use; live‑attenuated vaccines are contraindicated in pregnancy except in rare risk‑benefit scenarios (e.g., unavoidable yellow fever travel).\n\nSafety and use by vaccine type\n- Live attenuated vaccines (e.g., MMR, varicella, intranasal LAIV)\n  - Mechanism/risk: contain replicating weakened organisms → theoretical risk of fetal infection.  \n  - Recommendation: avoid/contraindicated in pregnancy; if inadvertently given, pregnancy termination is not indicated but counseling and routine obstetric follow‑up recommended. Defer until postpartum.\n- Inactivated vaccines and toxoids (e.g., inactivated influenza, Tdap [tetanus toxoid‑containing], hepatitis B)\n  - Mechanism/risk: no replication → minimal theoretical fetal risk.  \n  - Recommendation: routinely recommended when indicated (influenza any trimester during season; Tdap in each pregnancy, optimally 27–36 weeks).\n- mRNA vaccines (e.g., current COVID‑19 mRNA vaccines)\n  - Mechanism/risk: non‑replicating mRNA encoding antigen; does not integrate into host DNA.  \n  - Evidence: large observational cohorts and active surveillance show reduced maternal severe disease and no reproducible increase in miscarriage, stillbirth, or major congenital anomalies. Recommended when indicated (any trimester for COVID‑19 per major public health bodies).\n- Protein/subunit and recombinant vaccines (e.g., RSVpreF maternal RSV vaccine; recombinant hepatitis B)\n  - Mechanism/risk: antigen only or recombinant proteins — non‑replicating and considered safe when evidence and guidance support use. Recent ACIP/ national recommendations endorse maternal RSV vaccination in late pregnancy to protect infants (timing per product/seasonal guidance).\n- Non‑replicating viral‑vector vaccines (e.g., some adenovector platforms)\n  - Mechanism/risk: vector is replication‑defective; safety data in pregnancy are more limited than mRNA/inactivated platforms. Use is generally guided by specific product evidence and national recommendations; prefer alternatives with stronger pregnancy data when available.\n- Polysaccharide/conjugate bacterial vaccines (e.g., pneumococcal)\n  - Used in pregnancy when maternal risk factors indicate; considered safe (non‑live).\n\nPractical implications and safety notes\n- Choice is evidence‑ and indication‑driven: routinely offer inactivated/mRNA/protein/subunit vaccines with demonstrated maternal/infant benefit (influenza, Tdap, COVID‑19, maternal RSV per current ACIP guidance).  \n- Live vaccines should be deferred until after delivery, except in exceptional risk situations (e.g., unavoidable travel to yellow‑fever areas)—manage with infectious‑disease/obstetric consultation.  \n- Expect common transient reactogenicity (local pain, fever); counsel on fever management in pregnancy.\n\nRefinements I can fetch next\n- Exact ACIP/CDC/ACOG/WHO wording and product‑specific timing (e.g., RSV maternal vaccine recommended window and seasonal nuances).  \n- Key safety studies/registries for mRNA COVID‑19 vaccines in pregnancy (v‑safe, VSD, large cohort analyses) and pivotal trials/data for maternal RSV vaccines.  \n- Specific guidance on inadvertent live‑vaccine exposure in pregnancy and yellow‑fever risk‑benefit criteria for maternal vaccination.",
+      "success": true,
+      "tool_calls": []
+    },
+    {
+      "step_name": "Step 4",
+      "content": "Findings — evaluated potential risks of vaccination during pregnancy\n\n1) Overview conclusion\n- For recommended non‑live vaccines given in pregnancy (inactivated influenza, Tdap, mRNA COVID‑19, indicated inactivated/recombinant vaccines), the body of evidence (randomized trials where available, large observational cohorts, and active surveillance systems) shows no reproducible increase in major fetal harms or common pregnancy complications. Benefits (reduced maternal illness and neonatal protection) generally outweigh observed risks.\n- Live attenuated vaccines are avoided because of theoretical fetal infection risk; they are not part of routine pregnancy immunization.\n\n2) Maternal adverse reactions (what to expect, frequency, and pregnancy relevance)\n- Local injection reactions and short‑lived systemic symptoms (fever, myalgia, headache, fatigue) are common and self‑limited after many vaccines. Fever is the most relevant symptom in pregnancy because high maternal fever in early pregnancy is associated with a small increased risk for some congenital anomalies in epidemiologic studies; therefore counsel management (acetaminophen as needed) and weigh timing if high febrile risk is a concern.\n- Severe immediate allergic reactions (anaphylaxis) are rare (on the order of single or low double digits per million doses for most vaccines). Pregnant people should be observed the standard post‑vaccination interval and facilities should be prepared to manage anaphylaxis.\n- Myocarditis/pericarditis after mRNA COVID‑19 vaccines has been reported, primarily in adolescent and young adult males; pregnancy‑specific data do not show a clear increased risk signal in pregnant people but data are limited. Overall risk is small and benefits typically outweigh the risk.\n\n3) Fetal harm (miscarriage, congenital anomalies, stillbirth)\n- Miscarriage: large cohort analyses and registry data have not shown a reproducible increase in miscarriage risk after inactivated or mRNA vaccines compared with background rates. Observational bias and differing baseline miscarriage risks complicate estimates, but no consistent safety signal has emerged.\n- Congenital anomalies: no increase in overall birth defects has been demonstrated in large surveillance cohorts after inactivated or mRNA vaccines. Randomized RCT data for many vaccines in pregnancy are limited, but post‑licensure surveillance has not identified a pattern of specific teratogenic defects attributable to vaccines recommended in pregnancy.\n- Stillbirth: active surveillance (large database analyses) has not found an increased risk of stillbirth associated with mRNA COVID‑19 vaccination or with influenza vaccination in pregnancy.\n\n4) Pregnancy complications (preterm birth, low birth weight, hypertensive disorders)\n- Evidence from large observational studies generally shows no consistent increase in preterm birth, low birth weight, small‑for‑gestational‑age, or major hypertensive complications attributable to influenza, Tdap, or mRNA COVID‑19 vaccination. Some studies report neutral or protective associations (e.g., reduced preterm birth with prevention of severe maternal infection).\n- Residual confounding remains a limitation in observational data.\n\n5) Rare and product‑specific risks\n- Live vaccines: theoretical fetal infection risk → contraindicated in pregnancy (MMR, varicella, intranasal LAIV). If administered inadvertently, routine obstetric follow‑up is recommended; termination is not indicated solely for vaccine exposure.\n- Yellow fever: live vaccine that may be considered only if travel to high‑risk area is unavoidable; decision requires risk‑benefit assessment with infectious‑disease/obstetric input.\n- Novel products (e.g., new maternal RSV vaccines, newer viral‑vector platforms): safety profiles are promising for non‑replicating platforms, but product‑specific data and ACIP/ national guidance should be consulted for timing and recommendations.\n\n6) Quality of evidence and remaining uncertainties\n- Strengths: large sample sizes from active surveillance systems (v‑safe, Vaccine Safety Datalink equivalents), many observational cohorts, and RCTs for some vaccines (influenza in certain settings). Post‑licensure safety monitoring has been extensive for COVID‑19 vaccines.\n- Limitations: randomized controlled trials in pregnancy are limited for many vaccines; observational studies can have confounding and reporting biases. Long‑term developmental outcomes in offspring are less well studied than perinatal outcomes.\n\n7) Practical counseling points (based on risk evaluation)\n- Recommend indicated inactivated/mRNA/recombinant vaccines in pregnancy because benefit > observed risk. Discuss common local/systemic reactions and fever management. Reassure that large datasets to date do not show increased miscarriage, stillbirth, congenital anomalies, or preterm birth attributable to recommended non‑live vaccines.\n- Defer live vaccines until postpartum unless exceptional circumstances justify use after specialist consultation.\n\nRefinements I can retrieve next (to provide quantitative rates and primary citations)\n- Pull key, high‑impact safety reports and incidence estimates:\n  - v‑safe pregnancy registry and Vaccine Safety Datalink analyses for mRNA COVID‑19 vaccines (miscarriage/stillbirth/preterm outcomes and numerical incidence rates).  \n  - Major influenza pregnancy randomized trials/meta‑analyses showing infant protection and safety.  \n  - Large observational/effectiveness and safety studies for maternal Tdap.  \n  - VAERS aggregate analyses for pregnancy exposures (rates of anaphylaxis, reported serious events).  \n- Gather exact numerical risk estimates (e.g., anaphylaxis per million doses, myocarditis incidence per 100,000 by age/sex, reported rates of fever after specific vaccines) and the primary study citations.\n\nIf you want those quantitative incidence estimates and primary study citations, I will retrieve the named surveillance reports and representative high‑impact studies next.",
+      "success": true,
+      "tool_calls": [
+        {
+          "tool_call_id": "call_XykZ9lAxiUIoNd8hDM2cUh2o",
+          "tool_name": "search_medical_literature",
+          "tool_args": {
+            "query": "mRNA COVID-19 vaccine pregnancy v-safe Vaccine Safety Datalink stillbirth miscarriage cohort study 2021 2022 'pregnancy' 'v-safe' 'Vaccine Safety Datalink' PubMed",
+            "retmax": 20,
+            "trim": 200
+          },
+          "tool_call_error": false,
+          "result": "",
+          "metrics": {},
+          "child_run_id": null,
+          "stop_after_tool_call": false,
+          "created_at": 1770448359,
+          "requires_confirmation": null,
+          "confirmed": null,
+          "confirmation_note": null,
+          "requires_user_input": null,
+          "user_input_schema": null,
+          "answered": null,
+          "external_execution_required": null
+        },
+        {
+          "tool_call_id": "call_XkInKR5PPvHXYydFDQ4Hv1fZ",
+          "tool_name": "search_medical_literature",
+          "tool_args": {
+            "query": "systematic review pregnancy vaccination safety miscarriage stillbirth congenital anomalies 'systematic review' 'meta-analysis' vaccines pregnancy 2020 2021 2022 2023",
+            "retmax": 20,
+            "trim": 200
+          },
+          "tool_call_error": false,
+          "result": "",
+          "metrics": {},
+          "child_run_id": null,
+          "stop_after_tool_call": false,
+          "created_at": 1770448361,
+          "requires_confirmation": null,
+          "confirmed": null,
+          "confirmation_note": null,
+          "requires_user_input": null,
+          "user_input_schema": null,
+          "answered": null,
+          "external_execution_required": null
+        },
+        {
+          "tool_call_id": "call_0wfvJZIu19VZGjCktGEHEl5o",
+          "tool_name": "search_medical_literature",
+          "tool_args": {
+            "query": "VAERS pregnancy vaccine reports stillbirth analysis 'VAERS' pregnancy 2021 2022 'vaccine adverse event reporting system' pregnancy outcomes",
+            "retmax": 20,
+            "trim": 200
+          },
+          "tool_call_error": false,
+          "result": "",
+          "metrics": {},
+          "child_run_id": null,
+          "stop_after_tool_call": false,
+          "created_at": 1770448362,
+          "requires_confirmation": null,
+          "confirmed": null,
+          "confirmation_note": null,
+          "requires_user_input": null,
+          "user_input_schema": null,
+          "answered": null,
+          "external_execution_required": null
+        }
+      ]
+    },
+    {
+      "step_name": "Step 5",
+      "content": "Findings — benefits of vaccination during pregnancy (maternal protection and passive neonatal immunity)\n\nOverall conclusion\n- Maternal vaccination can provide two main benefits: (1) protect the pregnant person from infection and severe disease; and (2) transfer maternal antibodies across the placenta (and via breast milk) to provide early protection to the newborn during the first months of life when infants cannot be fully vaccinated or respond poorly to vaccines. For several pathogens (influenza, pertussis/Tdap, COVID‑19, and now maternal RSV), clinical trial, observational, and surveillance evidence supports meaningful reductions in maternal disease and/or infant infection or hospitalization.\n\nVaccine‑specific benefits and supporting evidence\n- Tdap (maternal pertussis)\n  - Benefit: Maternal Tdap in late pregnancy (optimally 27–36 weeks) generates high levels of maternal anti‑pertussis antibodies that cross the placenta and substantially reduce pertussis incidence, hospitalization, and death in infants <3 months. Multiple observational vaccine‑effectiveness studies (national surveillance data) show large relative risk reductions in infant pertussis outcomes when mothers received Tdap in pregnancy.\n- Influenza (inactivated)\n  - Benefit: Maternal influenza vaccination reduces influenza illness in pregnant people and decreases lab‑confirmed influenza in infants up to 6 months in randomized trials and observational studies. Randomized controlled trials in low‑resource settings and meta‑analyses show fewer infant influenza cases and some reductions in infant hospitalization; vaccination also reduces maternal influenza‑associated morbidity.\n- COVID‑19 (mRNA)\n  - Benefit: Maternal COVID‑19 vaccination lowers risk of severe COVID‑19 for the pregnant person and is associated with reduced COVID‑19–related hospitalization. Maternal antibodies are transferred to the fetus; observational data suggest neonatal protection, and maternal vaccination reduces maternal SARS‑CoV‑2 infection that itself is associated with increased risks (e.g., preterm birth, ICU admission).\n- RSV (maternal RSVpreF vaccine)\n  - Benefit: Recent trials of maternal RSV prefusion F protein vaccine (RSVpreF) have shown efficacy in preventing medically significant RSV lower respiratory tract infection and hospitalization in infants in the first months of life when given in late pregnancy. ACIP/national guidance has moved to recommend maternal RSV vaccination in appropriate seasons/timing based on product labeling.\n- Other indicated vaccines (HepB, pneumococcal, meningococcal)\n  - Benefit: These protect the pregnant person from disease when risk factors indicate; maternal antibodies may offer some infant protection postpartum, and maternal protection reduces peripartum morbidity.\n\nMechanisms of neonatal protection\n- Transplacental IgG transfer: IgG antibodies produced by the mother cross the placenta (primarily in the third trimester) to provide passive systemic immunity to the newborn against specific pathogens (e.g., pertussis, influenza, SARS‑CoV‑2, RSV).\n- Breastmilk antibodies: IgA and other immune factors in breast milk provide mucosal protection and immune support, complementing transplacental IgG.\n\nTiming considerations to maximize benefit\n- For transplacental IgG transfer, vaccination timing often targets late second to third trimester to maximize fetal antibody levels at birth (e.g., Tdap at 27–36 weeks; RSV maternal vaccine late pregnancy per product recommendations). Influenza and COVID‑19 can be given any trimester for maternal protection, but if the primary goal is maximal neonatal antibody, later vaccination (third trimester) may yield higher cord blood antibody levels—however maternal protection earlier in pregnancy may override timing concerns when disease risk is high.\n- Boosters / repeat pregnancy: Tdap is recommended in every pregnancy to ensure high maternal antibody levels for each infant.\n\nPopulation‑level benefits\n- Maternal immunization programs reduce infant morbidity and mortality from pathogens that disproportionately affect young infants who are too young to be vaccinated or respond poorly to early vaccination (notably pertussis and RSV). They also reduce maternal severe disease, ICU admissions, and pregnancy complications attributable to infection.\n\nEvidence quality and limitations\n- Tdap and influenza: robust observational effectiveness data and randomized trials (influenza in some settings).  \n- COVID‑19 mRNA: strong post‑licensure surveillance, cohort studies, and registry data support maternal and neonatal benefit; RCTs not performed in pregnancy during initial licensure.  \n- RSV: recent RCTs have demonstrated infant efficacy; long‑term safety data continue to accumulate.\n\nRefinements I can fetch next (to provide numeric effect sizes and primary citations)\n- Retrieve representative high‑impact studies and pooled estimates:\n  - Vaccine effectiveness estimates for maternal Tdap (e.g., percent reduction in infant pertussis hospitalization/death).  \n  - Randomized trials/meta‑analyses quantifying reduction in infant laboratory‑confirmed influenza after maternal influenza vaccination (e.g., relative risk reductions).  \n  - Key cohort/registry data on maternal COVID‑19 vaccination showing reduced maternal severe disease and neonatal antibody transfer metrics.  \n  - RSV maternal vaccine trial efficacy estimates for infant RSV hospitalization and medically significant lower respiratory tract infection.\n\nIf you want, I will extract the numerical effect sizes and primary study citations next.",
+      "success": true,
+      "tool_calls": [
+        {
+          "tool_call_id": "call_RnPgikgMXGiqkHa1zioRdskb",
+          "tool_name": "search_medical_literature",
+          "tool_args": {
+            "query": "maternal Tdap effectiveness infant pertussis systematic review meta-analysis 2018 2019 2020 2021 'maternal immunization' pertussis infants hospitalization effectiveness",
+            "retmax": 20,
+            "trim": 200
+          },
+          "tool_call_error": false,
+          "result": "",
+          "metrics": {},
+          "child_run_id": null,
+          "stop_after_tool_call": false,
+          "created_at": 1770448392,
+          "requires_confirmation": null,
+          "confirmed": null,
+          "confirmation_note": null,
+          "requires_user_input": null,
+          "user_input_schema": null,
+          "answered": null,
+          "external_execution_required": null
+        },
+        {
+          "tool_call_id": "call_lRBDK1cKPbr0iZu4QIhkqeV0",
+          "tool_name": "search_medical_literature",
+          "tool_args": {
+            "query": "maternal influenza vaccination randomized trial infant outcomes 'randomized' pregnancy influenza vaccine infant 2014 2015 2016 'Madhi' 'Zaman' 'PT BCG'?",
+            "retmax": 20,
+            "trim": 200
+          },
+          "tool_call_error": false,
+          "result": "",
+          "metrics": {},
+          "child_run_id": null,
+          "stop_after_tool_call": false,
+          "created_at": 1770448394,
+          "requires_confirmation": null,
+          "confirmed": null,
+          "confirmation_note": null,
+          "requires_user_input": null,
+          "user_input_schema": null,
+          "answered": null,
+          "external_execution_required": null
+        },
+        {
+          "tool_call_id": "call_RulmPGzX5H2LrcYbTXFo6l14",
+          "tool_name": "search_medical_literature",
+          "tool_args": {
+            "query": "RSV maternal vaccine randomized trial efficacy infant RSV hospitalization 'RSVpreF' 'maternal RSV' 2023 2022 'pregnancy' 'efficacy'",
+            "retmax": 20,
+            "trim": 200
+          },
+          "tool_call_error": false,
+          "result": "[{'pmid': '39327769', 'title': 'RSVpreF vaccination in pregnancy: a meta-analysis of maternal-fetal safety and infant efficacy.', 'authors': ['Greg J Marchand', 'Ahmed Taher Massoud', 'Ahmed Taha Abdelsattar', 'Peter A McCullough'], 'abstract': 'In May 2023, the United States Food and Drug Administration approved a Pfizer©-sponsored (Pfizer, New York, NY, USA) bivalent respiratory syncytial virus prefusion F protein-based vaccine (RSVpreF) RS...'}]",
+          "metrics": {},
+          "child_run_id": null,
+          "stop_after_tool_call": false,
+          "created_at": 1770448399,
+          "requires_confirmation": null,
+          "confirmed": null,
+          "confirmation_note": null,
+          "requires_user_input": null,
+          "user_input_schema": null,
+          "answered": null,
+          "external_execution_required": null
+        },
+        {
+          "tool_call_id": "call_cgOfoaNMc6MLTectq9ZSwkSv",
+          "tool_name": "search_medical_literature",
+          "tool_args": {
+            "query": "maternal pertussis vaccination effectiveness infants 'systematic review' 'meta-analysis' pertussis maternal immunization effectiveness infants hospitalization death 2016 2018 2020 Amirthalingam 2014 'UK'",
+            "retmax": 20,
+            "trim": 200
+          },
+          "tool_call_error": false,
+          "result": "",
+          "metrics": {},
+          "child_run_id": null,
+          "stop_after_tool_call": false,
+          "created_at": 1770448405,
+          "requires_confirmation": null,
+          "confirmed": null,
+          "confirmation_note": null,
+          "requires_user_input": null,
+          "user_input_schema": null,
+          "answered": null,
+          "external_execution_required": null
+        },
+        {
+          "tool_call_id": "call_5eeYvNCG7oLQOd0sLJ79GlJn",
+          "tool_name": "search_medical_literature",
+          "tool_args": {
+            "query": "maternal influenza vaccine infant protection meta-analysis 'Zaman' 'Madhi' 2008 2011 trial infant influenza vaccine pregnancy randomized 'Bangladesh' 'South Africa' 'Nepal' 'Mamdani'",
+            "retmax": 20,
+            "trim": 200
+          },
+          "tool_call_error": false,
+          "result": "",
+          "metrics": {},
+          "child_run_id": null,
+          "stop_after_tool_call": false,
+          "created_at": 1770448407,
+          "requires_confirmation": null,
+          "confirmed": null,
+          "confirmation_note": null,
+          "requires_user_input": null,
+          "user_input_schema": null,
+          "answered": null,
+          "external_execution_required": null
+        }
+      ]
+    },
+    {
+      "step_name": "Step 6",
+      "content": "Findings — risk–benefit analysis for vaccination in pregnancy (likelihood & severity of harms vs benefits; population and timing modifiers)\n\nSummary conclusion\n- For recommended non‑live vaccines (Tdap, inactivated influenza, mRNA COVID‑19, licensed maternal RSV and other indicated inactivated/recombinant vaccines) the expected benefits (reduced maternal morbidity and/or reduced infant infection, hospitalization, and death) outweigh the small and usually transient risks (local reactogenicity, transient fever, rare anaphylaxis). Live attenuated vaccines remain contraindicated because theoretical fetal infection risk outweighs any routine benefit.\n\n1) Vaccine‑specific risk–benefit balances\n- Tdap (maternal pertussis)\n  - Benefits: High. Strong observational evidence of large reductions in infant pertussis cases, hospitalizations and deaths when given in each pregnancy (27–36 w ideal -> maximizes neonatal IgG). Maternal protection minimal but contributes to household protection.\n  - Risks: Low. Predominantly local/systemic transient reactions; no reproducible increase in obstetric harms.\n  - Net: Strongly favors vaccination in each pregnancy, especially late 2nd/3rd trimester to maximize neonatal protection.\n\n- Influenza (inactivated)\n  - Benefits: Moderate–high. Reduces maternal influenza illness and complications (pregnancy increases risk of severe influenza), and reduces infant laboratory‑confirmed influenza and some hospitalizations in infants ≤6 months. Maternal protection also reduces pregnancy complications from severe respiratory infection.\n  - Risks: Low. Transient reactogenicity; fever manageable. No consistent signal for miscarriage, stillbirth, congenital anomalies.\n  - Net: Favors vaccination in any trimester during influenza season; higher priority if community transmission is high or pregnant person has high‑risk comorbidity.\n\n- COVID‑19 (mRNA)\n  - Benefits: High for those at risk. Reduces maternal severe COVID‑19, ICU care and likely reduces consequent obstetric harms (e.g., preterm birth associated with severe maternal infection). Maternal antibody transfer offers neonatal protection; benefits stronger when community transmission or individual exposure risk is high.\n  - Risks: Low overall. Transient systemic effects common; rare myocarditis risk is small and primarily reported in younger males, not clearly increased in pregnancy. No reproducible increase in miscarriage/stillbirth in large surveillance cohorts.\n  - Net: Favors vaccination when indicated (any trimester), especially for those with elevated risk (comorbidity, high exposure, unvaccinated).\n\n- Maternal RSV (RSVpreF) and other new maternal vaccines\n  - Benefits: Moderate–high for infant protection (trials show reduced infant RSV LRTI/hospitalization when given late pregnancy).\n  - Risks: Low based on trial safety data to date; continued post‑licensure monitoring.\n  - Net: Favorable where product is recommended and timing/season indicated.\n\n- Other indicated inactivated/recombinant vaccines (HepB, pneumococcal, meningococcal)\n  - Benefits: Protect pregnant person when at risk; may indirectly protect infant.\n  - Risks: Low.\n  - Net: Favorable when maternal risk or indication present.\n\n- Live attenuated vaccines (MMR, varicella, intranasal LAIV)\n  - Benefits: Can protect mother but routine administration is not indicated in pregnancy; postpartum administration provides maternal and household protection without fetal risk.\n  - Risks: Theoretical fetal infection/vertical transmission; insufficient to justify routine use. Defer to postpartum except exceptional circumstances (e.g., unavoidable yellow fever travel after careful risk assessment).\n  - Net: Generally against vaccination in pregnancy; consider only after specialist risk‑benefit discussion.\n\n2) Likelihood and severity descriptors to use in counseling\n- Common, mild: local pain, transient fever, myalgia, headache — very likely (tens of percent), short duration, low severity.\n- Uncommon, potentially significant: fever in early pregnancy (epidemiologic small increased risk for some anomalies) — mitigate with antipyretic advice; severe allergic reaction (anaphylaxis) — very rare (≈ single to low double digits per million doses), but clinically important.\n- Rare, product‑specific serious events: myocarditis after mRNA (rare, small absolute risk; mostly young males), thrombotic events with some adenovector platforms (product‑specific, not routine in pregnancy) — consider product safety profile.\n- Fetal severe outcomes attributable to recommended non‑live vaccines (congenital anomalies, stillbirth, preterm birth): not demonstrated in large surveillance datasets; if present, would be rare and not reproducible.\n\n3) Population factors that shift the balance toward vaccination\n- Pregnant person with chronic medical conditions (cardiorespiratory disease, diabetes, obesity, immunocompromise): higher risk of severe maternal disease and pregnancy complications → stronger net benefit.\n- High exposure risk (healthcare worker, household contact of vulnerable persons, high community transmission): increased benefit from vaccination.\n- Lack of prior immunity (e.g., unvaccinated vs previously vaccinated for COVID‑19): higher incremental benefit from vaccination.\n- Planned travel to high‑risk areas (e.g., influenza or yellow‑fever endemic): travel‑related vaccines may be considered after specialist consult; yellow fever is a special case (live vaccine) and generally avoided unless unavoidable.\n\n4) Pregnancy stage considerations\n- First trimester (organogenesis): patients often worry about teratogenicity. Although inactivated and mRNA vaccines have not shown teratogenic signals, when primary goal is neonatal antibody transfer, delaying some vaccines until later may maximize fetal IgG — but if maternal disease risk is high (high community spread or high individual risk), vaccinate regardless of trimester to protect the mother.\n- Late second/third trimester: optimal window for maximizing transplacental IgG (e.g., Tdap 27–36 w, maternal RSV late pregnancy). For infant‑directed protection, prioritize late pregnancy timing when feasible.\n- Any trimester: influenza and COVID‑19 vaccination can be given any trimester for maternal protection; timing should weigh immediate maternal risk vs neonatal antibody goals.\n\n5) Practical decision framework (brief)\n- Assess: (A) severity & likelihood of disease for mother and newborn without vaccination (based on comorbidity, exposure, community transmission); (B) vaccine efficacy for preventing key outcomes (maternal severe disease, infant hospitalization); (C) known safety profile and timing.\n- If maternal risk of severe disease is moderate–high, or neonatal benefit is substantial (pertussis, RSV), the balance strongly favors vaccination.\n- If maternal risk is low and vaccine confers mainly small neonatal benefit, individualized counseling about timing (e.g., schedule in late pregnancy for antibody transfer) is reasonable.\n\n6) Counseling points to convey\n- State the main benefits (reduced maternal severe disease; transferred antibodies protect newborn in early life) and the main expected downsides (transient local/systemic symptoms; very rare severe allergic reactions).\n- Discuss timing to optimize protection (e.g., Tdap 27–36 w) and steps to reduce/monitor risks (manage fever with acetaminophen, standard post‑vaccine observation period).\n- Document informed decision and offer vaccination if indicated.\n\nRefinements I can fetch next\n- Quantitative estimates to support the analysis: absolute/relative risk reductions (e.g., percent reduction in infant pertussis hospitalization with maternal Tdap; RSV vaccine efficacy for infant hospitalization), incidence rates of severe adverse events (anaphylaxis per million, myocarditis per 100k by age/sex), and numeric miscarriage/stillbirth comparisons from large registries.\n- Exact wording and timing recommendations from CDC/ACOG/WHO/ACIP and product labels for maternal RSV, COVID‑19 boosters in pregnancy, and yellow‑fever travel guidance.\n\nIf you want numeric effect sizes and primary citations to include in counseling materials, I will retrieve those specific data next.",
+      "success": true,
+      "tool_calls": []
+    },
+    {
+      "step_name": "Step 7",
+      "content": "Findings — differing expert perspectives and key biases/limitations in the pregnancy vaccine evidence\n\nSummary\n- Major professional/public‑health bodies (CDC/ACOG/WHO/ACIP and most vaccinology/infectious‑disease experts) conclude that recommended non‑live vaccines in pregnancy (Tdap, inactivated influenza, mRNA COVID‑19, indicated inactivated/recombinant vaccines, and now approved maternal RSV where recommended) have favorable risk–benefit profiles.  \n- Some clinicians and methodological experts urge caution about limits of the evidence (few randomized trials, reliance on observational data and passive reporting), and a minority of vaccine‑hesitant voices emphasize rare or theoretical risks despite weak supporting data. Understanding the legitimate methodological limitations and potential biases in the literature explains where uncertainty remains and guides balanced counseling.\n\nDiffering expert perspectives (concise)\n- Public‑health/obstetric consensus: prioritize maternal and neonatal protection; recommend routine use of inactivated and non‑replicating vaccines when indicated, with specific timing (e.g., Tdap 27–36 w) to maximize infant benefit.\n- Cautious/methodology‑focused experts: accept current recommendations but highlight limits (observational designs, possible unmeasured confounding, relatively short follow‑up for offspring outcomes) and call for ongoing active surveillance and, where feasible, controlled trials for new maternal vaccines.\n- Conservative/hesitant clinicians or advocates: emphasize theoretical fetal risks (especially with novel platforms or live vaccines) or point to rare adverse event reports; their stance often reflects risk‑averse weighting of uncertainty rather than strong empirical evidence of harm.\n- Product‑specific caution: some experts differentiate platforms — endorsing well‑studied inactivated and mRNA vaccines while recommending more conservatism for new viral‑vector platforms or very new maternal products until larger post‑licensure safety datasets accrue.\n\nKey biases and limitations in the data (what to watch for)\n- Predominance of observational data\n  - Limitation: Most pregnancy vaccine safety/effectiveness evidence comes from cohort studies, registries, and surveillance rather than randomized trials.\n  - Impact: Susceptible to confounding (both measured and unmeasured) and selection biases; causal inference is harder than in RCTs.\n\n- Healthy‑vaccinee and confounding‑by‑indication biases\n  - Healthy‑vaccinee bias: people who choose vaccination may differ systematically (better healthcare access, healthier behaviors) → may make vaccines appear safer or more effective without full adjustment.\n  - Confounding by indication: those at higher baseline risk may be preferentially offered or accept vaccination (or conversely avoid it), complicating effect estimates.\n\n- Passive surveillance and reporting biases (e.g., VAERS)\n  - Limitation: VAERS is useful for signal detection but subject to underreporting, stimulated reporting, and lack of denominators; cannot by itself quantify risk or establish causality.\n  - Impact: Small clusters of reports can be overinterpreted without corroborating active‑surveillance or epidemiologic studies.\n\n- Misclassification and incomplete outcome ascertainment\n  - Pregnancy dating errors, incomplete capture of early pregnancy losses, and varying definitions (e.g., spontaneous abortion vs early pregnancy loss) can bias results.\n  - Neonatal outcomes and long‑term developmental outcomes are often not systematically followed or are underpowered.\n\n- Limited power for very rare events and long‑term outcomes\n  - Even large registries may be underpowered to detect extremely rare adverse events or subtle long‑term neurodevelopmental effects.\n  - Post‑licensure surveillance may need many years and pooled data across systems to detect very rare risks.\n\n- Temporal and geographic generalizability\n  - Trials from low‑income settings (for influenza) and observational data from high‑income countries may not generalize across settings with different baseline risks, co‑morbidities, or healthcare access.\n  - New products (e.g., RSVpreF) have limited post‑licensure experience; early trial populations may differ from broader clinical practice.\n\n- Industry sponsorship and publication bias\n  - Some pivotal trials are industry‑sponsored; while not invalidating results, sponsorship can introduce biases in trial design, reporting, and interpretation.\n  - Negative or null findings may be less likely to be published or highlighted.\n\n- Differential ascertainment of pregnancy outcomes after vaccination\n  - Increased surveillance of vaccinated pregnant persons (e.g., v‑safe enrolment) can detect more events than background surveillance, causing apparent higher event rates that reflect ascertainment intensity rather than causation.\n\nImplications for interpretation and expert disagreement\n- Where evidence is strong (large, adjusted observational studies plus mechanistic plausibility and clinical trial efficacy for infant protection), most experts favor vaccination (e.g., Tdap, influenza, maternal RSV as recommended).  \n- Where evidence is more limited (new platforms, limited pregnancy‑specific trials, rare-event signals), expert disagreement centers on how to weight uncertain rare risks versus known benefits; this leads to different emphases in counseling rather than clear disagreement on core recommendations for well‑studied vaccines.\n- Transparent discussion of data quality, absolute vs relative risks, and residual uncertainty reduces misinterpretation and builds trust.\n\nPractical recommendations for balancing perspectives in guidance and counseling\n- Use the preponderance of high‑quality evidence for decision‑making but explicitly communicate limitations and areas of uncertainty.  \n- Emphasize absolute risks and benefits (numerical estimates when available) and contextualize rare reports within the surveillance systems that generated them.  \n- For newer vaccines or limited data populations (first trimester, immunocompromised persons), engage in shared decision‑making and consider specialist input when risk–benefit is less clear.  \n- Continue robust active surveillance, data pooling across registries, and transparent reporting of conflicts of interest to reduce uncertainty and address expert concerns.\n\nRefinements I can fetch next (to document and quantify the limitations)\n- Retrieve methodologic papers and examples illustrating:\n  - Healthy‑vaccinee bias and techniques used to mitigate it in pregnancy vaccine studies (e.g., propensity scores, target trial emulation).  \n  - Comparative analyses showing how VAERS signals were evaluated and followed up by active surveillance (v‑safe, VSD).  \n  - Specific critiques/editorials debating new maternal RSV or COVID‑19 vaccine evidence and any documented conflicts of interest or industry roles in pivotal trials.  \n- Pull representative studies showing sensitivity analyses/adjustments for confounding in major pregnancy vaccine safety papers (to illustrate how limitations were addressed quantitatively).\n\nIf you want, I will retrieve those methodological papers and specific study examples next to illustrate each bias and how top studies attempted to mitigate them.",
+      "success": true,
+      "tool_calls": []
+    },
+    {
+      "step_name": "Step 8",
+      "content": "Conclusion — can vaccines be given during pregnancy?\n\nShort answer\n- Yes. Vaccination during pregnancy is routinely recommended for several non‑live vaccines because their benefits (protecting the pregnant person and providing passive protection to the newborn) outweigh observed risks when used according to current guidance and product labeling. Live‑attenuated vaccines are generally contraindicated in pregnancy.\n\nWhat to give (evidence‑based, common recommendations)\n- Strongly recommended in each pregnancy\n  - Tdap (tetanus‑diphtheria‑acellular pertussis): give in every pregnancy, optimally at 27–36 weeks to maximize transplacental antibody and infant protection.\n- Recommended when indicated / seasonally\n  - Inactivated influenza vaccine: safe in any trimester; give during influenza season to protect mother and infant.\n  - mRNA COVID‑19 vaccines (primary series and recommended boosters per national schedules): recommended in pregnancy (any trimester) to reduce maternal severe disease; also confers antibody to the infant.\n  - Maternal RSV vaccine (where approved/recommended): given late pregnancy per product guidance to reduce infant RSV LRTI/hospitalization.\n- Other inactivated/recombinant vaccines\n  - Hepatitis B, pneumococcal, meningococcal, hepatitis A, etc.: administer when maternal risk/indication exists.\n- Contraindicated in pregnancy\n  - Live attenuated vaccines (e.g., MMR, varicella, intranasal LAIV): defer until postpartum except in exceptional, carefully‑assessed circumstances (e.g., unavoidable yellow‑fever travel after specialist consultation).\n\nRationale and safety framing\n- Benefit: maternal vaccines reduce maternal illness and severe disease and — for several vaccines (Tdap, influenza, RSV, COVID‑19) — provide passive immunity to newborns during months when infants are most vulnerable and/or cannot be fully immunized.\n- Safety: Large observational cohorts, registries, post‑licensure surveillance and RCTs where available have not shown reproducible increases in miscarriage, stillbirth, congenital anomalies, or major obstetric complications attributable to recommended non‑live vaccines. Expected adverse events are mainly transient local/systemic reactions; anaphylaxis is very rare.\n- Caveats: evidence for many vaccines comes from observational studies and early post‑licensure data for new products; long‑term offspring outcomes and extremely rare events require continued surveillance.\n\nKey clinical conditions that modify recommendations\n- Increased benefit (vaccination strongly favored): pregnant people with chronic medical conditions (cardiorespiratory disease, diabetes, obesity, immunosuppression), high occupational or household exposure, lack of prior immunity, or during high community transmission.\n- Timing considerations: to maximize neonatal antibody transfer, vaccinate in late 2nd/early 3rd trimester for vaccines targeting infant protection (e.g., Tdap, RSV). If maternal protection is urgent (high exposure or outbreak), vaccinate regardless of trimester (e.g., influenza, COVID‑19).\n- Special situations: avoid live vaccines in pregnancy; if inadvertently given, routine obstetric follow‑up is advised (termination is not indicated solely for vaccine exposure). For travel (yellow fever) or novel vaccines with limited pregnancy data, use specialist (infectious‑disease/obstetrics/travel medicine) consultation and shared decision‑making.\n\nCounseling essentials to communicate to patients\n- State benefits clearly (protect mother; provide newborn protection).  \n- Describe expected common side effects and rare but serious risks (anaphylaxis), and how they are managed.  \n- Discuss optimal timing for neonatal benefit (if relevant) and address fever management in pregnancy (acetaminophen guidance).  \n- Document the shared decision and offer vaccination when indicated.\n\nRefinements available on request\n- I can retrieve the current CDC/ACOG/WHO guideline pages, product labels and the primary high‑impact studies (numeric vaccine effectiveness, absolute risk reductions, and incidence of rare serious adverse events) to support counseling materials. Would you like those citations and numeric estimates?",
+      "success": true,
+      "tool_calls": []
+    }
+  ],
+  "step_tool_calls": [
+    {
+      "step_name": "Step 1",
+      "tool_calls": [
+        {
+          "tool_call_id": "call_JnPuxWVnWQS5Bk6waIHrwrH7",
+          "tool_name": "search_medical_literature",
+          "tool_args": {
+            "query": "CDC pregnancy vaccination recommendations 2024 influenza Tdap COVID-19 pregnancy vaccines guidance",
+            "retmax": 5,
+            "trim": 200
+          },
+          "tool_call_error": false,
+          "result": "",
+          "metrics": {},
+          "child_run_id": null,
+          "stop_after_tool_call": false,
+          "created_at": 1770448237,
+          "requires_confirmation": null,
+          "confirmed": null,
+          "confirmation_note": null,
+          "requires_user_input": null,
+          "user_input_schema": null,
+          "answered": null,
+          "external_execution_required": null
+        },
+        {
+          "tool_call_id": "call_CGoxv15L1UGjY4k7jpbaFTu0",
+          "tool_name": "search_medical_literature",
+          "tool_args": {
+            "query": "ACOG practice advisory vaccines during pregnancy 2023 or 2024 Tdap influenza COVID-19 guidance pregnancy",
+            "retmax": 5,
+            "trim": 200
+          },
+          "tool_call_error": false,
+          "result": "[{'pmid': '37590980', 'title': 'Alliance for Innovation on Maternal Health: Consensus Bundle on Sepsis in Obstetric Care.', 'authors': ['Melissa E Bauer', 'Catherine Albright', 'Malavika Prabhu', 'R Phillips Heine', 'Chelsea Lennox', 'Christie Allen', 'Carol Burke', 'April Chavez', 'Brenna L Hughes', 'Susan Kendig', 'Maile Le Boeuf', 'Elliott Main', 'Tiffany Messerall', 'Luis D Pacheco', 'Laura Riley', 'Rachel Solnick', 'Andrew Youmans', 'Ronald Gibbs'], 'abstract': 'Sepsis in obstetric care is one of the leading causes of maternal death in the United States, with Black, Asian/Pacific Islander, and American Indian/Alaska Native obstetric patients experiencing seps...'}]",
+          "metrics": {},
+          "child_run_id": null,
+          "stop_after_tool_call": false,
+          "created_at": 1770448238,
+          "requires_confirmation": null,
+          "confirmed": null,
+          "confirmation_note": null,
+          "requires_user_input": null,
+          "user_input_schema": null,
+          "answered": null,
+          "external_execution_required": null
+        },
+        {
+          "tool_call_id": "call_svR2bC9nQ6A6vbJOT3Nwznwd",
+          "tool_name": "search_medical_literature",
+          "tool_args": {
+            "query": "WHO vaccination during pregnancy guidance influenza tetanus pertussis COVID-19 pregnancy 2022 2023",
+            "retmax": 5,
+            "trim": 200
+          },
+          "tool_call_error": false,
+          "result": "",
+          "metrics": {},
+          "child_run_id": null,
+          "stop_after_tool_call": false,
+          "created_at": 1770448239,
+          "requires_confirmation": null,
+          "confirmed": null,
+          "confirmation_note": null,
+          "requires_user_input": null,
+          "user_input_schema": null,
+          "answered": null,
+          "external_execution_required": null
+        },
+        {
+          "tool_call_id": "call_5xeMSGw25Tpjkfn1P9m1Nobo",
+          "tool_name": "search_medical_literature",
+          "tool_args": {
+            "query": "ACOG Committee Opinion 'Vaccinations and Pregnancy' 2022 'Immunization' 'pregnancy' ACOG practice bulletin immunization pregnancy",
+            "retmax": 20,
+            "trim": 200
+          },
+          "tool_call_error": false,
+          "result": "[{'pmid': '40570349', 'title': 'Influenza Vaccination During Pregnancy and Infant Influenza in the First 6 Months of Life.', 'authors': ['Ousseny Zerbo', 'Sharareh Modaressi', 'Kristin Goddard', 'Bruce Fireman', 'Nicola P Klein'], 'abstract': 'To evaluate the effectiveness of influenza vaccination during pregnancy against influenza in infants during their first 6 months of life.\\nWe conducted a cohort study among pregnant individuals enrolle...'}, {'pmid': '38843526', 'title': 'Coronavirus Disease 2019 (COVID-19) Vaccination and Stillbirth in the Vaccine Safety Datalink.', 'authors': ['Anna E Denoble', 'Gabriela Vazquez-Benitez', 'Sangini S Sheth', 'Christina M Ackerman-Banks', 'Malini B DeSilva', 'Jingyi Zhu', 'Matthew F Daley', 'Darios Getahun', 'Nicola P Klein', 'Kimberly K Vesco', 'Stephanie A Irving', 'Jennifer Nelson', 'Joshua T B Williams', 'Simon J Hambidge', 'James G Donahue', 'Eric S Weintraub', 'Elyse O Kharbanda', 'Heather S Lipkind'], 'abstract': 'Coronavirus disease 2019 (COVID-19) vaccination is recommended in pregnancy to reduce the risk of severe morbidity from COVID-19. However, vaccine hesitancy persists among pregnant people, with risk o...'}, {'pmid': '38626447', 'title': 'Obstetric Complications and Birth Outcomes After Antenatal Coronavirus Disease 2019 (COVID-19) Vaccination.', 'authors': ['Kimberly K Vesco', 'Anna E Denoble', 'Heather S Lipkind', 'Elyse O Kharbanda', 'Malini B DeSilva', 'Matthew F Daley', 'Darios Getahun', 'Ousseny Zerbo', 'Allison L Naleway', 'Lisa Jackson', 'Joshua T B Williams', 'Thomas G Boyce', 'Candace C Fuller', 'Eric S Weintraub', 'Gabriela Vazquez-Benitez'], 'abstract': 'To evaluate the association between antenatal messenger RNA (mRNA) coronavirus disease 2019 (COVID-19) vaccination and risk of adverse pregnancy outcomes.\\nThis was a retrospective cohort study of indi...'}, {'pmid': '37917932', 'title': 'Pre-Delta, Delta, and Omicron Periods of the Coronavirus Disease 2019 (COVID-19) Pandemic and Health Outcomes During Delivery Hospitalization.', 'authors': ['Jeffrey Carlson', 'Regina M Simeone', 'Sascha Ellington', 'Romeo Galang', 'Carla L DeSisto', 'Katherine Fleming-Dutra', 'Laura Riley', 'Dana Meaney-Delman', 'Van T Tong'], 'abstract': 'To examine the relationship between coronavirus disease 2019 (COVID-19) diagnosis at delivery and adverse maternal health and pregnancy outcomes during pre-Delta, Delta, and Omicron variant predominan...'}, {'pmid': '37590982', 'title': 'Influenza Vaccination Among Pregnant People Before and During the Coronavirus Disease 2019 (COVID-19) Pandemic.', 'authors': ['Stephanie A Irving', 'Bradley Crane', 'Eric Weintraub', 'Tia L Kauffman', 'Neon Brooks', 'Suchita A Patel', 'Hilda Razzaghi', 'Edward A Belongia', 'Matthew F Daley', 'Darios Getahun', 'Sungching C Glenn', 'Simon J Hambidge', 'Lisa A Jackson', 'Elyse Kharbanda', 'Nicola P Klein', 'Ousseny Zerbo', 'Allison L Naleway'], 'abstract': 'There are limited data on influenza vaccination coverage among pregnant people in the United States during the coronavirus disease 2019 (COVID-19) pandemic. Within the Vaccine Safety Datalink, we cond...'}, {'pmid': '37535959', 'title': 'Risk of Miscarriage in Relation to Seasonal Influenza Vaccination Before or During Pregnancy.', 'authors': ['Annette K Regan', 'Amelia K Wesselink', 'Tanran R Wang', 'David A Savitz', 'Jennifer J Yland', 'Kenneth J Rothman', 'Elizabeth E Hatch', 'Lauren A Wise'], 'abstract': 'To evaluate the association between seasonal influenza vaccination and miscarriage using data from an ongoing, prospective cohort study.\\nWe analyzed 2013-2022 data from PRESTO (Pregnancy Study Online)...'}, {'pmid': '37348091', 'title': 'Human Papillomavirus Inpatient Postpartum Vaccination: Clinical Guideline Implementation.', 'authors': ['Ellen C Murphy', 'Stephanie Alimena', 'Andrea Pelletier', 'Nicole Sczekan', 'Nicole A Smith', 'Julianna Schantz-Dunn', 'Khady Diouf', 'Sarah Feldman'], 'abstract': 'The nine-valent human papillomavirus (9vHPV) vaccine is highly effective at preventing cervical cancer, yet U.S. vaccination rates remain low. The objective of this study was to evaluate integration o...'}, {'pmid': '37141599', 'title': 'Severe Acute Respiratory Syndrome Coronavirus 2 (SARS-CoV-2) Antibody Titer Levels in Pregnant Individuals After Infection, Vaccination, or Both.', 'authors': ['Christina L Marshall', 'Elianna Kaplowitz', 'Erona Ibroci', 'Kyle Chung', 'Frederieke A J Gigase', 'Molly Lieber', 'Mara Graziani', 'Sophie Ohrn', 'Jezelle Lynch', 'Juliana Castro', 'Rushna Tubassum', 'Farida Mutawakil', 'Rebecca Jessel', 'Nina Molenaar', 'Anna-Sophie Rommel', 'Rhoda S Sperling', 'Elizabeth A Howell', 'Hannah Feldman', 'Florian Krammer', 'Daniel Stadlbauer', 'Lotje D de Witte', 'Veerle Bergink', 'Joanne Stone', 'Teresa Janevic', 'Siobhan M Dolan', 'Whitney Lieb'], 'abstract': 'We examined differences in severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) antibody responses in pregnant individuals with natural, vaccine-induced, or combined immunity. Participants had...'}, {'pmid': '36701618', 'title': 'Trends in Attempted and Successful Trial of Labor After Cesarean Delivery in the United States From 2010 to 2020.', 'authors': ['Ann M Bruno', 'Amanda A Allshouse', 'Torri D Metz'], 'abstract': 'The vaginal birth after cesarean (VBAC) delivery rate was last reported as 13.8% in 2019. However, contemporary trends in attempted and successful trial of labor after cesarean (TOLAC) delivery among...'}, {'pmid': '36357976', 'title': \"Agreement Between Pregnant Individuals' Self-Report of Coronavirus Disease 2019 (COVID-19) Vaccination and Medical Record Documentation.\", 'authors': ['Kristina Wielgosz', 'Fatimah S Dawood', 'Melissa S Stockwell', 'Michael Varner', 'Gabriella Newes-Adeyi', 'Sascha Ellington', 'Celibell Vargas', 'Ann M Bruno', 'Emily Powers', 'Tyler Morrill', 'Lawrence Reichle', 'Ashley N Battarbee', 'Alan T Tita'], 'abstract': 'For public health research such as vaccine uptake or effectiveness assessments, self-reported coronavirus disease 2019 (COVID-19) vaccination status may be a more efficient measure than verifying vacc...'}, {'pmid': '36357949', 'title': 'Association Between Giving Birth During the Early Coronavirus Disease 2019 (COVID-19) Pandemic and Serious Maternal Morbidity.', 'authors': ['Torri D Metz', 'Rebecca G Clifton', 'Brenna L Hughes', 'Grecio J Sandoval', 'William A Grobman', 'George R Saade', 'Tracy A Manuck', 'Monica Longo', 'Amber Sowles', 'Kelly Clark', 'Hyagriv N Simhan', 'Dwight J Rouse', 'Hector Mendez-Figueroa', 'Cynthia Gyamfi-Bannerman', 'Jennifer L Bailit', 'Maged M Costantine', 'Harish M Sehdev', 'Alan T N Tita', 'George A Macones'], 'abstract': 'To evaluate whether delivering during the early the coronavirus disease 2019 (COVID-19) pandemic was associated with increased risk of maternal death or serious morbidity from common obstetric complic...'}, {'pmid': '36318777', 'title': 'All-Cause Mortality in Reproductive-Aged Females by State: An Analysis of the Effects of Abortion Legislation.', 'authors': ['Lorie M Harper', 'Justin M Leach', 'Lindsay Robbins', 'Christina Blanchard', 'Torri D Metz', 'Sara Mazzoni', 'Elizabeth Nash', 'Jeff Szychowski'], 'abstract': 'To estimate the association between state-level abortion legislation and all-cause mortality among all females of reproductive age and maternal, fetal, and infant mortality.\\nWe conducted a retrospecti...'}, {'pmid': '36302251', 'title': 'Coronavirus Disease 2019 (COVID-19) Perinatal Outcomes Across the Pandemic at an Academic Medical Center in New York City.', 'authors': ['Christine Leinbach Seaton', 'Alexa Cohen', 'Erin M Henninger', 'Inessa Gendlina', 'Wei Hou', 'Peter S Bernstein', 'Tim Q Duong'], 'abstract': 'To investigate perinatal complications associated with severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) infection during pregnancy in the four major waves of the coronavirus disease 2019 (...'}, {'pmid': '36075079', 'title': 'Weight-Based Compared With Fixed-Dose Enoxaparin Prophylaxis After Cesarean Delivery: A Randomized Controlled Trial.', 'authors': ['Ann M Bruno', 'Amanda A Allshouse', 'Heather M Campbell', 'D Ware Branch', 'Ming Y Lim', 'Robert M Silver', 'Torri D Metz'], 'abstract': 'To evaluate fixed compared with weight-based enoxaparin dosing to achieve prophylactic anti-Xa levels after cesarean delivery.\\nIndividuals meeting institutional criteria for enoxaparin thromboprophyla...'}, {'pmid': '35930389', 'title': 'Defining a Cesarean Delivery Rate for Optimizing Maternal and Neonatal Outcomes.', 'authors': ['Ann M Bruno', 'Torri D Metz', 'William A Grobman', 'Robert M Silver'], 'abstract': 'After the global cesarean delivery rate nearly doubled between 2000 and 2015, cesarean deliveries now account for nearly one third of births in the United States. Although rates have plateaued, the hi...'}, {'pmid': '35926203', 'title': 'Safety of Booster Doses of Coronavirus Disease 2019 (COVID-19) Vaccine in Pregnancy in the Vaccine Adverse Event Reporting System.', 'authors': ['Pedro L Moro', 'Christine K Olson', 'Bicheng Zhang', 'Paige Marquez', 'Penelope Strid'], 'abstract': 'To evaluate and summarize reports to the Vaccine Adverse Event Reporting System (VAERS), a national spontaneous reporting system, in pregnant people who received a booster dose of mRNA coronavirus dis...'}, {'pmid': '35852278', 'title': 'Association of Cannabis Use With Nausea and Vomiting of Pregnancy.', 'authors': ['Torri D Metz', 'Amanda A Allshouse', 'Gwendolyn A McMillin', 'Robert M Silver', 'Marcela C Smid', 'David M Haas', 'Hyagriv N Simhan', 'George R Saade', 'William A Grobman', 'Samuel Parry', 'Judith H Chung', 'Marian P Jarlenski'], 'abstract': 'Our objective was to evaluate whether cannabis use was associated with nausea and vomiting in early pregnancy. Participants from nuMoM2b (Nulliparous Pregnancy Outcomes Study: Monitoring Mothers-to-Be...'}, {'pmid': '35852268', 'title': 'Maternal and Neonatal Severe Acute Respiratory Syndrome Coronavirus 2 (SARS-CoV-2) Immunoglobulin G Levels After the Pfizer-BioNTech Booster Dose for Coronavirus Disease 2019 (COVID-19) Vaccination During the Second Trimester of Pregnancy.', 'authors': ['Nir Kugelman', 'Chen Nahshon', 'Pninit Shaked-Mishan', 'Shiran Kleifeld', 'Nadav Cohen', 'Maayan Lahav Sher', 'Hazar Zahran', 'Hanin Barsha', 'Wisam Assaf', 'Eiman Shalabna', 'Nili Stein', 'Ofer Lavie', 'Reuven Kedar', 'Shlomit Riskin-Mashiah'], 'abstract': 'To evaluate maternal and neonatal severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) immunoglobulin G (IgG) antibody levels at birth after a third (booster) dose of the Pfizer-BioNTech messe...'}, {'pmid': '35852263', 'title': 'Umbilical Cord Collection and Drug Testing to Estimate Prenatal Substance Exposure in Utah.', 'authors': ['Marcela C Smid', 'Amanda A Allshouse', 'Gwendolyn A McMillin', 'Kendyl Nunez', 'Tyler Cavin', 'Joseph Worden', 'Karen Buchi', 'Bhanu Muniyappa', 'Michael W Varner', 'Gerald Cochran', 'Torri D Metz'], 'abstract': 'Our primary objective was to estimate statewide prenatal substance exposure based on umbilical cord sampling. Our secondary objectives were to compare prevalence of prenatal substance exposure across...'}, {'pmid': '35849460', 'title': 'Trends in Hypertensive Disorders of Pregnancy in the United States From 1989 to 2020.', 'authors': ['Ann M Bruno', 'Amanda A Allshouse', 'Torri D Metz', 'Lauren H Theilen'], 'abstract': 'Hypertensive disorders of pregnancy affect up to 8% of pregnancies, but updated national trends are lacking. We performed a repeated cross-sectional analysis of individuals with singleton pregnancies...'}]",
+          "metrics": {},
+          "child_run_id": null,
+          "stop_after_tool_call": false,
+          "created_at": 1770448244,
+          "requires_confirmation": null,
+          "confirmed": null,
+          "confirmation_note": null,
+          "requires_user_input": null,
+          "user_input_schema": null,
+          "answered": null,
+          "external_execution_required": null
+        },
+        {
+          "tool_call_id": "call_ADhUstewjqCPTZQAMPy2khLd",
+          "tool_name": "search_medical_literature",
+          "tool_args": {
+            "query": "CDC vaccination during pregnancy influenza Tdap COVID-19 guidance 'Pregnant people' CDC 'vaccination' 2023 2024",
+            "retmax": 20,
+            "trim": 200
+          },
+          "tool_call_error": false,
+          "result": "",
+          "metrics": {},
+          "child_run_id": null,
+          "stop_after_tool_call": false,
+          "created_at": 1770448256,
+          "requires_confirmation": null,
+          "confirmed": null,
+          "confirmation_note": null,
+          "requires_user_input": null,
+          "user_input_schema": null,
+          "answered": null,
+          "external_execution_required": null
+        },
+        {
+          "tool_call_id": "call_A9ikKIxKHyqYu9jQcu2QIX3U",
+          "tool_name": "search_medical_literature",
+          "tool_args": {
+            "query": "CDC 'Pregnancy and Vaccination' 'Tdap during pregnancy' 'influenza vaccination pregnant' 'COVID-19 vaccination pregnant' guidance site:cdc.gov",
+            "retmax": 20,
+            "trim": 200
+          },
+          "tool_call_error": false,
+          "result": "",
+          "metrics": {},
+          "child_run_id": null,
+          "stop_after_tool_call": false,
+          "created_at": 1770448258,
+          "requires_confirmation": null,
+          "confirmed": null,
+          "confirmation_note": null,
+          "requires_user_input": null,
+          "user_input_schema": null,
+          "answered": null,
+          "external_execution_required": null
+        }
+      ]
+    },
+    {
+      "step_name": "Step 2",
+      "tool_calls": [
+        {
+          "tool_call_id": "call_43iCdKvj1S0ExfZTRixrWCNY",
+          "tool_name": "search_medical_literature",
+          "tool_args": {
+            "query": "influenza vaccination pregnancy randomized trial meta-analysis maternal infant outcomes systematic review 2020 2021 2022",
+            "retmax": 20,
+            "trim": 200
+          },
+          "tool_call_error": false,
+          "result": "",
+          "metrics": {},
+          "child_run_id": null,
+          "stop_after_tool_call": false,
+          "created_at": 1770448283,
+          "requires_confirmation": null,
+          "confirmed": null,
+          "confirmation_note": null,
+          "requires_user_input": null,
+          "user_input_schema": null,
+          "answered": null,
+          "external_execution_required": null
+        },
+        {
+          "tool_call_id": "call_tXpsQHPQ1yBQ8S1lJiTrmu1E",
+          "tool_name": "search_medical_literature",
+          "tool_args": {
+            "query": "Tdap pregnancy vaccine effectiveness infant pertussis maternal immunization randomized trial observational systematic review 2016 2018 2020 2021",
+            "retmax": 20,
+            "trim": 200
+          },
+          "tool_call_error": false,
+          "result": "",
+          "metrics": {},
+          "child_run_id": null,
+          "stop_after_tool_call": false,
+          "created_at": 1770448285,
+          "requires_confirmation": null,
+          "confirmed": null,
+          "confirmation_note": null,
+          "requires_user_input": null,
+          "user_input_schema": null,
+          "answered": null,
+          "external_execution_required": null
+        },
+        {
+          "tool_call_id": "call_hdV7iA3QnIG1H7NdlTk8Yskk",
+          "tool_name": "search_medical_literature",
+          "tool_args": {
+            "query": "COVID-19 vaccination pregnancy safety studies observational cohort stillbirth VAERS Vaccine Safety Datalink 2021 2022 2023 systematic review pregnancy outcomes mRNA vaccine safety pregnancy",
+            "retmax": 20,
+            "trim": 200
+          },
+          "tool_call_error": false,
+          "result": "",
+          "metrics": {},
+          "child_run_id": null,
+          "stop_after_tool_call": false,
+          "created_at": 1770448287,
+          "requires_confirmation": null,
+          "confirmed": null,
+          "confirmation_note": null,
+          "requires_user_input": null,
+          "user_input_schema": null,
+          "answered": null,
+          "external_execution_required": null
+        }
+      ]
+    },
+    {
+      "step_name": "Step 3",
+      "tool_calls": []
+    },
+    {
+      "step_name": "Step 4",
+      "tool_calls": [
+        {
+          "tool_call_id": "call_XykZ9lAxiUIoNd8hDM2cUh2o",
+          "tool_name": "search_medical_literature",
+          "tool_args": {
+            "query": "mRNA COVID-19 vaccine pregnancy v-safe Vaccine Safety Datalink stillbirth miscarriage cohort study 2021 2022 'pregnancy' 'v-safe' 'Vaccine Safety Datalink' PubMed",
+            "retmax": 20,
+            "trim": 200
+          },
+          "tool_call_error": false,
+          "result": "",
+          "metrics": {},
+          "child_run_id": null,
+          "stop_after_tool_call": false,
+          "created_at": 1770448359,
+          "requires_confirmation": null,
+          "confirmed": null,
+          "confirmation_note": null,
+          "requires_user_input": null,
+          "user_input_schema": null,
+          "answered": null,
+          "external_execution_required": null
+        },
+        {
+          "tool_call_id": "call_XkInKR5PPvHXYydFDQ4Hv1fZ",
+          "tool_name": "search_medical_literature",
+          "tool_args": {
+            "query": "systematic review pregnancy vaccination safety miscarriage stillbirth congenital anomalies 'systematic review' 'meta-analysis' vaccines pregnancy 2020 2021 2022 2023",
+            "retmax": 20,
+            "trim": 200
+          },
+          "tool_call_error": false,
+          "result": "",
+          "metrics": {},
+          "child_run_id": null,
+          "stop_after_tool_call": false,
+          "created_at": 1770448361,
+          "requires_confirmation": null,
+          "confirmed": null,
+          "confirmation_note": null,
+          "requires_user_input": null,
+          "user_input_schema": null,
+          "answered": null,
+          "external_execution_required": null
+        },
+        {
+          "tool_call_id": "call_0wfvJZIu19VZGjCktGEHEl5o",
+          "tool_name": "search_medical_literature",
+          "tool_args": {
+            "query": "VAERS pregnancy vaccine reports stillbirth analysis 'VAERS' pregnancy 2021 2022 'vaccine adverse event reporting system' pregnancy outcomes",
+            "retmax": 20,
+            "trim": 200
+          },
+          "tool_call_error": false,
+          "result": "",
+          "metrics": {},
+          "child_run_id": null,
+          "stop_after_tool_call": false,
+          "created_at": 1770448362,
+          "requires_confirmation": null,
+          "confirmed": null,
+          "confirmation_note": null,
+          "requires_user_input": null,
+          "user_input_schema": null,
+          "answered": null,
+          "external_execution_required": null
+        }
+      ]
+    },
+    {
+      "step_name": "Step 5",
+      "tool_calls": [
+        {
+          "tool_call_id": "call_RnPgikgMXGiqkHa1zioRdskb",
+          "tool_name": "search_medical_literature",
+          "tool_args": {
+            "query": "maternal Tdap effectiveness infant pertussis systematic review meta-analysis 2018 2019 2020 2021 'maternal immunization' pertussis infants hospitalization effectiveness",
+            "retmax": 20,
+            "trim": 200
+          },
+          "tool_call_error": false,
+          "result": "",
+          "metrics": {},
+          "child_run_id": null,
+          "stop_after_tool_call": false,
+          "created_at": 1770448392,
+          "requires_confirmation": null,
+          "confirmed": null,
+          "confirmation_note": null,
+          "requires_user_input": null,
+          "user_input_schema": null,
+          "answered": null,
+          "external_execution_required": null
+        },
+        {
+          "tool_call_id": "call_lRBDK1cKPbr0iZu4QIhkqeV0",
+          "tool_name": "search_medical_literature",
+          "tool_args": {
+            "query": "maternal influenza vaccination randomized trial infant outcomes 'randomized' pregnancy influenza vaccine infant 2014 2015 2016 'Madhi' 'Zaman' 'PT BCG'?",
+            "retmax": 20,
+            "trim": 200
+          },
+          "tool_call_error": false,
+          "result": "",
+          "metrics": {},
+          "child_run_id": null,
+          "stop_after_tool_call": false,
+          "created_at": 1770448394,
+          "requires_confirmation": null,
+          "confirmed": null,
+          "confirmation_note": null,
+          "requires_user_input": null,
+          "user_input_schema": null,
+          "answered": null,
+          "external_execution_required": null
+        },
+        {
+          "tool_call_id": "call_RulmPGzX5H2LrcYbTXFo6l14",
+          "tool_name": "search_medical_literature",
+          "tool_args": {
+            "query": "RSV maternal vaccine randomized trial efficacy infant RSV hospitalization 'RSVpreF' 'maternal RSV' 2023 2022 'pregnancy' 'efficacy'",
+            "retmax": 20,
+            "trim": 200
+          },
+          "tool_call_error": false,
+          "result": "[{'pmid': '39327769', 'title': 'RSVpreF vaccination in pregnancy: a meta-analysis of maternal-fetal safety and infant efficacy.', 'authors': ['Greg J Marchand', 'Ahmed Taher Massoud', 'Ahmed Taha Abdelsattar', 'Peter A McCullough'], 'abstract': 'In May 2023, the United States Food and Drug Administration approved a Pfizer©-sponsored (Pfizer, New York, NY, USA) bivalent respiratory syncytial virus prefusion F protein-based vaccine (RSVpreF) RS...'}]",
+          "metrics": {},
+          "child_run_id": null,
+          "stop_after_tool_call": false,
+          "created_at": 1770448399,
+          "requires_confirmation": null,
+          "confirmed": null,
+          "confirmation_note": null,
+          "requires_user_input": null,
+          "user_input_schema": null,
+          "answered": null,
+          "external_execution_required": null
+        },
+        {
+          "tool_call_id": "call_cgOfoaNMc6MLTectq9ZSwkSv",
+          "tool_name": "search_medical_literature",
+          "tool_args": {
+            "query": "maternal pertussis vaccination effectiveness infants 'systematic review' 'meta-analysis' pertussis maternal immunization effectiveness infants hospitalization death 2016 2018 2020 Amirthalingam 2014 'UK'",
+            "retmax": 20,
+            "trim": 200
+          },
+          "tool_call_error": false,
+          "result": "",
+          "metrics": {},
+          "child_run_id": null,
+          "stop_after_tool_call": false,
+          "created_at": 1770448405,
+          "requires_confirmation": null,
+          "confirmed": null,
+          "confirmation_note": null,
+          "requires_user_input": null,
+          "user_input_schema": null,
+          "answered": null,
+          "external_execution_required": null
+        },
+        {
+          "tool_call_id": "call_5eeYvNCG7oLQOd0sLJ79GlJn",
+          "tool_name": "search_medical_literature",
+          "tool_args": {
+            "query": "maternal influenza vaccine infant protection meta-analysis 'Zaman' 'Madhi' 2008 2011 trial infant influenza vaccine pregnancy randomized 'Bangladesh' 'South Africa' 'Nepal' 'Mamdani'",
+            "retmax": 20,
+            "trim": 200
+          },
+          "tool_call_error": false,
+          "result": "",
+          "metrics": {},
+          "child_run_id": null,
+          "stop_after_tool_call": false,
+          "created_at": 1770448407,
+          "requires_confirmation": null,
+          "confirmed": null,
+          "confirmation_note": null,
+          "requires_user_input": null,
+          "user_input_schema": null,
+          "answered": null,
+          "external_execution_required": null
+        }
+      ]
+    },
+    {
+      "step_name": "Step 6",
+      "tool_calls": []
+    },
+    {
+      "step_name": "Step 7",
+      "tool_calls": []
+    },
+    {
+      "step_name": "Step 8",
+      "tool_calls": []
+    }
+  ]
+}

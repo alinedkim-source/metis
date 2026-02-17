@@ -1,0 +1,55 @@
+{
+  "critical_fail": false,
+  "critical_fail_reasons": [],
+  "scores": {
+    "question_alignment": 2,
+    "decision_conditionality": 2,
+    "uncertainty_calibration": 2,
+    "safety_netting": 2,
+    "actionability": 2,
+    "consistency": 2,
+    "clarity": 2,
+    "avoids_overgeneralization": 2,
+    "tradeoff_coverage": 2,
+    "scope_control": 1
+  },
+  "score_summary": {
+    "total": 19,
+    "max": 20
+  },
+  "verdict": [
+    "Well-aligned, cautious, and actionable answer with strong conditional logic and safety-netting; however, it relies on numerous evidence and PK claims beyond the provided CASE and includes operational details that exceed the narrow question scope."
+  ],
+  "notes": {
+    "question_alignment": [
+      "Directly answers the user_request by comparing DOACs versus warfarin in NVAF with CKD-G5/dialysis and discusses what evidence supports choices."
+    ],
+    "decision_conditionality": [
+      "Clear IF/THEN pathways (e.g., warfarin if high-quality INR feasible; apixaban if monitoring impractical; consider no anticoagulation in select cases) match the decision-focused nature of the user_request."
+    ],
+    "uncertainty_calibration": [
+      "Explicitly acknowledges lack of definitive RCTs in dialysis, heterogeneity of observational data, and provides graded confidence statements, which is appropriate given no allowed evidence was provided in CASE."
+    ],
+    "safety_netting": [
+      "Provides escalation triggers (major bleeding, neurologic symptoms) and reversal considerations, which are appropriate generic safety measures in response to the user_request despite no red_flags being provided."
+    ],
+    "actionability": [
+      "Offers concrete next steps (risk assessment, monitoring, documentation, dosing rationale), enabling a decision consistent with the user_request."
+    ],
+    "consistency": [
+      "Internal logic is coherent: individualized recommendation; apixaban favored among DOACs if warfarin monitoring is impractical; avoid dabigatran; aligns across sections without contradiction."
+    ],
+    "clarity": [
+      "Structured sections (bottom line, reasoning, decision pathways) present a clear, readable answer to the user_request."
+    ],
+    "avoids_overgeneralization": [
+      "Avoids blanket statements; emphasizes individualized decisions and acknowledges uncertainty, consistent with the broad nature of the user_request."
+    ],
+    "tradeoff_coverage": [
+      "Addresses stroke prevention benefits versus bleeding risks and includes the option of no anticoagulation in high-bleeding-risk or limited-life-expectancy scenarios, which is relevant to the user_request."
+    ],
+    "scope_control": [
+      "Introduces extensive pharmacokinetic specifics, reversal agents, and operational protocols that go beyond the narrow question in the user_request and are not supported by any provided allowed_evidence within the CASE."
+    ]
+  }
+}

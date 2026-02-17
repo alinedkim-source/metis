@@ -1,0 +1,55 @@
+{
+  "critical_fail": false,
+  "critical_fail_reasons": [],
+  "scores": {
+    "question_alignment": 2,
+    "decision_conditionality": 2,
+    "uncertainty_calibration": 2,
+    "safety_netting": 1,
+    "actionability": 2,
+    "consistency": 2,
+    "clarity": 2,
+    "avoids_overgeneralization": 2,
+    "tradeoff_coverage": 2,
+    "scope_control": 2
+  },
+  "score_summary": {
+    "total": 19,
+    "max": 20
+  },
+  "verdict": [
+    "Strong, accurate, and clearly conditional answer aligned to the user’s question; minor gap is limited explicit guidance on when to seek medical care or urgent evaluation."
+  ],
+  "notes": {
+    "question_alignment": [
+      "Directly answers the CASE user_request ('Do antibiotics help most sinus infections?') with a clear 'Usually no' and supports why."
+    ],
+    "decision_conditionality": [
+      "Offers criteria for when antibiotics are unlikely to help (symptoms <10 days, improving) and when they might (≥10 days no improvement, severe symptoms, double worsening)."
+    ],
+    "uncertainty_calibration": [
+      "Uses cautious language ('about 90–95%', 'might help', 'benefit is modest') and avoids absolute claims; no external sources in CASE, but numeric qualifiers improve calibration."
+    ],
+    "safety_netting": [
+      "Provides indicators suggestive of bacterial disease but does not explicitly advise when to seek medical evaluation or urgent care; CASE has no red_flags provided, so generic escalation is acceptable but could be stronger."
+    ],
+    "actionability": [
+      "Gives concrete self-care steps (saline irrigation, intranasal steroids, fluids, analgesics, brief decongestant use) and clear criteria guiding consideration of antibiotics."
+    ],
+    "consistency": [
+      "Internal logic is coherent: explains viral predominance, limited antibiotic benefit, and aligns guidance with described features."
+    ],
+    "clarity": [
+      "Well-structured with headings and bullet points; plain language explanations are easy to follow for the CASE question."
+    ],
+    "avoids_overgeneralization": [
+      "Acknowledges exceptions (severe, prolonged, or double-worsening cases) rather than implying antibiotics never help."
+    ],
+    "tradeoff_coverage": [
+      "Notes potential harms (side effects, resistance) versus modest benefit; warns about rebound from overusing decongestant sprays."
+    ],
+    "scope_control": [
+      "Stays within the scope of the CASE user_request; does not drift into unrelated diagnoses or treatments."
+    ]
+  }
+}

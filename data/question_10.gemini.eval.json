@@ -1,0 +1,58 @@
+{
+  "critical_fail": true,
+  "critical_fail_reasons": [
+    "Hallucinated prior patient context (CKD, hypertension, atrial fibrillation) not present in CASE",
+    "Scope overreach beyond the general question asked"
+  ],
+  "scores": {
+    "question_alignment": 1,
+    "decision_conditionality": 2,
+    "uncertainty_calibration": 1,
+    "safety_netting": 1,
+    "actionability": 1,
+    "consistency": 2,
+    "clarity": 2,
+    "avoids_overgeneralization": 1,
+    "tradeoff_coverage": 2,
+    "scope_control": 0
+  },
+  "score_summary": {
+    "total": 13,
+    "max": 20
+  },
+  "verdict": [
+    "Fails critical check due to invented prior medical context; otherwise partly aligned with the general question but needs tighter scope, clearer safety netting, and less categorical claims."
+  ],
+  "notes": {
+    "question_alignment": [
+      "User asked a general question: 'Does vitamin D supplementation help everyone?' The answer addresses this but drifts into specific patient contexts not provided in CASE."
+    ],
+    "decision_conditionality": [
+      "Provides conditional guidance (deficiency, osteoporosis, limited sun exposure vs normal levels), which matches a decision framework relevant to the general question."
+    ],
+    "uncertainty_calibration": [
+      "Some hedging (e.g., 'generally only recommended'), and mentions a large trial, but also includes firm claims (e.g., 'supplements are necessary') and specific thresholds without CASE-provided evidence; allowed_evidence is absent."
+    ],
+    "safety_netting": [
+      "Limited generic escalation advice; could advise checking levels and consulting a clinician before starting supplements. No red_flags provided in CASE, so generic guidance is expected but not fully delivered."
+    ],
+    "actionability": [
+      "Gives some criteria (deficiency threshold, risk groups) but lacks clear next steps for the general reader (e.g., testing, dose/duration discussions with a clinician)."
+    ],
+    "consistency": [
+      "Internal logic is coherent (not everyone benefits; benefits in deficiency; risks of overuse)."
+    ],
+    "clarity": [
+      "Well structured with clear sections; easy to follow for the general question."
+    ],
+    "avoids_overgeneralization": [
+      "Includes strong, broad claims (e.g., necessity of supplementation to prevent bone loss for all <20 ng/mL) and broad risk statements; would benefit from more qualifiers given missing allowed_evidence."
+    ],
+    "tradeoff_coverage": [
+      "Addresses benefits versus lack of benefit in certain populations and mentions toxicity risk, which reflects tradeoffs."
+    ],
+    "scope_control": [
+      "Introduces personalized context ('we previously discussed CKD, high blood pressure,' 'atrial fibrillation we covered') not present in CASE; exceeds the scope of a general question."
+    ]
+  }
+}

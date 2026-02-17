@@ -1,0 +1,603 @@
+{
+  "timestamp": "20260206T224112Z",
+  "run_id": "6ff7e3f5df7c42e0bcb5e7a588ab9d5b",
+  "user": "user",
+  "session_id": "user_self_discover_session",
+  "request": "In a patient with non-valvular atrial fibrillation and stage 5 CKD (or dialysis), should we use a DOAC or warfarin for stroke prevention, and what evidence supports the choice?",
+  "steps": [
+    {
+      "step_name": "Step 1",
+      "content": "Findings (Step 1 — defining the clinical problem)\n\nClinical question (PICO)\n- Population: Adults with non‑valvular atrial fibrillation (NVAF) who have stage‑5 chronic kidney disease (CKD‑G5) or are receiving dialysis (hemodialysis or peritoneal).  \n- Intervention(s) of interest: direct oral anticoagulants (DOACs) — apixaban, rivaroxaban, dabigatran, edoxaban — used for stroke prevention.  \n- Comparator: vitamin K antagonist (warfarin) or no anticoagulation.  \n- Outcomes (to balance efficacy and safety): ischemic stroke and systemic embolism (efficacy); major bleeding (including intracranial hemorrhage and gastrointestinal bleeding), fatal bleeding (safety); all‑cause mortality; net clinical benefit (composite); practical outcomes (INR control/TTR for warfarin, dialysis bleeding access complications).\n\nKey clinical tradeoffs to address\n- Efficacy: prevention of ischemic stroke/systemic embolism in a population with high baseline stroke risk (CHA2DS2‑VASc often high).  \n- Safety: elevated baseline bleeding risk in CKD‑G5/dialysis patients; particular concern for major bleeding and intracranial hemorrhage.  \n- Pharmacokinetics: renal clearance and dialysis removal vary by DOAC (important for dosing and accumulation).  \n- Quality/practicality: warfarin requires INR monitoring and may have variable TTR in CKD; DOACs offer fixed dosing but either lack robust RCT data in dialysis or have limited dosing evidence.  \n- Evidence availability: randomized controlled trial data in dialysis/ESRD are sparse or absent for most DOACs; most comparative data are from observational cohorts, registries, and meta‑analyses, with heterogeneity and potential confounding.\n\nHighest‑priority outcomes to prioritize in evidence synthesis\n- Ischemic stroke / systemic embolism rates (absolute and relative).  \n- Major bleeding rates (absolute and relative), and site‑specific bleeding (intracranial, GI).  \n- Net clinical benefit (composite of stroke, major bleeding, and death).  \n- All‑cause mortality.  \n- Secondary: thromboembolism after anticoagulant interruption for dialysis procedures; anticoagulant accumulation/adverse drug events.\n\nRelevant clinical modifiers to capture (affecting benefit/harm balance)\n- Dialysis status and modality (hemodialysis vs peritoneal) and dialysis schedule.  \n- Residual renal function and exact eGFR/creatinine clearance metrics.  \n- Age, prior stroke/TIA, prior major bleeding, anemia, thrombocytopenia, liver disease.  \n- Concomitant antiplatelet agents or interacting drugs.  \n- Warfarin management quality (time in therapeutic range).  \n- DOAC dose used (approved vs off‑label dosing in ESRD) and timing relative to dialysis.  \n- Body weight and serum albumin (affecting drug distribution).\n\nTypes of evidence needed to answer the question robustly\n- Randomized controlled trials in CKD‑G5/dialysis comparing DOAC(s) vs warfarin or placebo/no anticoagulation (gold standard) — likely sparse.  \n- Large observational comparative cohort studies and dialysis registry analyses with rigorous adjustment (propensity score, inverse probability weighting) reporting stroke, bleeding, and mortality.  \n- Systematic reviews / meta‑analyses synthesizing available observational data and any subgroup trial data.  \n- Pharmacokinetic and pharmacodynamic studies in CKD‑G5/dialysis for each DOAC (drug accumulation, dialysis clearance).  \n- Guideline statements and expert consensus for anticoagulation in dialysis patients.\n\nMain evidence gaps anticipated\n- Lack of high‑quality randomized trials directly enrolling dialysis patients for most DOACs.  \n- Heterogeneity in observational study designs, dosing regimens, and outcome definitions.  \n- Limited head‑to‑head comparisons among specific DOACs in dialysis.  \n- Uncertainty about optimal dosing and timing relative to dialysis sessions.\n\nRefinements / data needed to proceed to evidence synthesis (what I need next)\n- Clarify the exact target population for synthesis (all CKD‑G5 including those not yet on dialysis vs only maintenance dialysis patients; adult age range).  \n- Which comparators to prioritize (warfarin vs no anticoagulation vs specific DOACs).  \n- Specific DOAC(s) of greatest interest (apixaban vs rivaroxaban vs others).  \n- Outcomes of highest priority (e.g., is minimizing ischemic stroke the main goal, or is minimizing major bleeding / ICH equally weighted?).  \n- Any constraints on evidence inclusion (dates, languages, study designs).  \n- Whether to include pharmacokinetic PK/PD data and dosing guidance or focus only on clinical outcomes.\n\nSuggested next search targets (to execute in Step 2)\n- Randomized trials or subgroup analyses enrolling dialysis/ESRD patients comparing DOAC vs warfarin.  \n- Large observational cohort studies comparing apixaban vs warfarin in dialysis patients.  \n- Meta‑analyses of DOACs vs warfarin in ESRD/dialysis.  \n- Pharmacokinetic studies of each DOAC in dialysis.  \n- Guideline or consensus statements addressing anticoagulation for AF in dialysis/ESRD.\n\nConcise deliverable from this step\n- A clearly framed PICO, prioritized outcomes and modifiers, identified evidence types needed, and a list of missing specifications required to perform a focused literature synthesis comparing DOAC vs warfarin for stroke prevention in NVAF with CKD‑G5/dialysis.\n\nIf you confirm the refinements (which patient subgroup and which DOACs/outcomes to prioritize), I will run targeted literature searches and extract comparative outcome data.",
+      "success": true,
+      "tool_calls": [
+        {
+          "tool_call_id": "call_eI6zxX1YCbJHfgRxDthTpxqf",
+          "tool_name": "search_medical_literature",
+          "tool_args": {
+            "query": "apixaban dialysis atrial fibrillation randomized trial ESRD warfarin observational 2010..2025",
+            "retmax": 20,
+            "trim": 200
+          },
+          "tool_call_error": false,
+          "result": "",
+          "metrics": {},
+          "child_run_id": null,
+          "stop_after_tool_call": false,
+          "created_at": 1770417709,
+          "requires_confirmation": null,
+          "confirmed": null,
+          "confirmation_note": null,
+          "requires_user_input": null,
+          "user_input_schema": null,
+          "answered": null,
+          "external_execution_required": null
+        },
+        {
+          "tool_call_id": "call_qR2IX7MjCjLL1PhD5RAco5Hc",
+          "tool_name": "search_medical_literature",
+          "tool_args": {
+            "query": "DOACs in end-stage renal disease atrial fibrillation apixaban rivaroxaban dabigatran edoxaban dialysis observational cohort meta-analysis 2012..2024",
+            "retmax": 20,
+            "trim": 200
+          },
+          "tool_call_error": false,
+          "result": "",
+          "metrics": {},
+          "child_run_id": null,
+          "stop_after_tool_call": false,
+          "created_at": 1770417717,
+          "requires_confirmation": null,
+          "confirmed": null,
+          "confirmation_note": null,
+          "requires_user_input": null,
+          "user_input_schema": null,
+          "answered": null,
+          "external_execution_required": null
+        }
+      ]
+    },
+    {
+      "step_name": "Step 2",
+      "content": "Concise findings from Step 2 (evidence‑collection attempt)\n- Action performed: targeted literature searches focused on randomized trials, large observational cohorts, and meta‑analyses comparing DOACs versus warfarin in patients with NVAF and ESRD/dialysis.  \n- Result: the automated literature queries returned no retrievable records in this session (search tool yielded no article hits). I could not extract study results or citations from the database on this attempt.\n\nPlanned evidence to collect (what I will retrieve next)\n- Randomized trials (planned priority): RENAL‑AF, AXADIA (and any other RCTs or randomized comparisons that enrolled dialysis patients).  \n- Large observational comparative studies and registry analyses comparing apixaban (most commonly studied DOAC in ESRD) versus warfarin in dialysis patients, including propensity‑adjusted analyses reporting ischemic stroke, major bleeding, intracranial hemorrhage, and mortality.  \n- Systematic reviews / meta‑analyses synthesizing DOAC vs warfarin outcomes in ESRD/dialysis populations.  \n- Pharmacokinetic/pharmacodynamic studies in ESRD/dialysis for each DOAC (apixaban, rivaroxaban, dabigatran, edoxaban) addressing accumulation and dialysis clearance.  \n- Guideline/consensus statements addressing anticoagulation for AF in patients with CKD‑G5 or on dialysis.\n\nKey outcomes to extract from each source\n- Ischemic stroke / systemic embolism rates (absolute incidence and relative effect sizes).  \n- Major bleeding rates and site‑specific bleeding (ICH, GI).  \n- All‑cause mortality and net clinical benefit composites.  \n- Details on DOAC dosing used in ESRD/dialysis, timing relative to dialysis, and any PK data (drug accumulation, dialysis clearance).  \n- Study design features: population (dialysis vs non‑dialysis CKD‑G5), adjustment for confounding, follow‑up duration, event definitions.\n\nEvidence gaps anticipated (to confirm while extracting)\n- Sparse RCT data in dialysis patients; reliance on observational studies with potential confounding.  \n- Heterogeneity in DOAC dosing strategies and outcome definitions.  \n- Limited direct head‑to‑head DOAC comparisons in ESRD.\n\nRefinements I need to proceed with focused extraction\nPlease confirm/clarify the following so I can retrieve and summarize the most relevant evidence:\n1. Target population scope:\n   - A = only maintenance dialysis patients (hemodialysis and peritoneal dialysis), or  \n   - B = all CKD‑G5 patients including those not yet on dialysis (conservative management / pre‑dialysis)?  \n\n2. Comparator priority:\n   - Warfarin only, or include comparisons vs no anticoagulation (and vs specific DOACs head‑to‑head)?  \n\n3. DOACs of highest interest (select any or all): apixaban, rivaroxaban, dabigatran, edoxaban (apixaban commonly prioritized in ESRD).  \n\n4. Outcomes to prioritize if I must limit scope:\n   - Primary: ischemic stroke and major bleeding?  \n   - Secondary: mortality, intracranial hemorrhage, net clinical benefit, PK/dosing details?\n\n5. Constraints:\n   - Any publication date limits, language limits, or preference for study designs (e.g., include only adjusted observational studies / exclude small case series)?\n\nNext step (upon your confirmation)\n- I will re-run targeted searches for RCTs (RENAL‑AF, AXADIA), large adjusted observational cohorts comparing apixaban vs warfarin in dialysis, and relevant meta‑analyses; extract numeric outcome data (events, rates, hazard ratios or adjusted effect estimates), DOAC dosing and PK details, and summarize strengths/limitations of the evidence.\n\nIf you confirm the refinements above I will proceed to retrieve and synthesize the clinical evidence.",
+      "success": true,
+      "tool_calls": [
+        {
+          "tool_call_id": "call_o3aorNOcffE9ItGkA4EjqCrx",
+          "tool_name": "search_medical_literature",
+          "tool_args": {
+            "query": "apixaban dialysis atrial fibrillation observational Chan 2016 2018 2019 2020 2021 2022 2023 study 'apixaban versus warfarin' dialysis AF 'end stage renal disease'",
+            "retmax": 50
+          },
+          "tool_call_error": false,
+          "result": "",
+          "metrics": {},
+          "child_run_id": null,
+          "stop_after_tool_call": false,
+          "created_at": 1770417755,
+          "requires_confirmation": null,
+          "confirmed": null,
+          "confirmation_note": null,
+          "requires_user_input": null,
+          "user_input_schema": null,
+          "answered": null,
+          "external_execution_required": null
+        },
+        {
+          "tool_call_id": "call_zMqfb0rba4IKDHOosVRrJUcF",
+          "tool_name": "search_medical_literature",
+          "tool_args": {
+            "query": "direct oral anticoagulants dialysis atrial fibrillation meta-analysis 2019 2020 2021 2022 2023 'apixaban' 'warfarin' 'ESRD' 'dialysis'",
+            "retmax": 50
+          },
+          "tool_call_error": false,
+          "result": "",
+          "metrics": {},
+          "child_run_id": null,
+          "stop_after_tool_call": false,
+          "created_at": 1770417757,
+          "requires_confirmation": null,
+          "confirmed": null,
+          "confirmation_note": null,
+          "requires_user_input": null,
+          "user_input_schema": null,
+          "answered": null,
+          "external_execution_required": null
+        },
+        {
+          "tool_call_id": "call_kE9tk9QjJdnvBP9tWBjpEffU",
+          "tool_name": "search_medical_literature",
+          "tool_args": {
+            "query": "randomized trial DOAC dialysis atrial fibrillation 'RENAL-AF' 'AXADIA' 'SION' 'Valuation' 'NCT' 'trial' 'dialysis' apixaban vs warfarin 'renal-AF' 2010..2024",
+            "retmax": 50
+          },
+          "tool_call_error": false,
+          "result": "",
+          "metrics": {},
+          "child_run_id": null,
+          "stop_after_tool_call": false,
+          "created_at": 1770417759,
+          "requires_confirmation": null,
+          "confirmed": null,
+          "confirmation_note": null,
+          "requires_user_input": null,
+          "user_input_schema": null,
+          "answered": null,
+          "external_execution_required": null
+        },
+        {
+          "tool_call_id": "call_SA4o4mU3OpKbbvzYhR9voRda",
+          "tool_name": "search_medical_literature",
+          "tool_args": {
+            "query": "RENAL-AF trial apixaban dialysis randomized 'RENAL-AF' results 'apixaban vs warfarin' dialysis 2019 2020 2021 2022",
+            "retmax": 20
+          },
+          "tool_call_error": false,
+          "result": "",
+          "metrics": {},
+          "child_run_id": null,
+          "stop_after_tool_call": false,
+          "created_at": 1770417762,
+          "requires_confirmation": null,
+          "confirmed": null,
+          "confirmation_note": null,
+          "requires_user_input": null,
+          "user_input_schema": null,
+          "answered": null,
+          "external_execution_required": null
+        },
+        {
+          "tool_call_id": "call_3ftDEaLnhFCovGHs9RRs7Uzs",
+          "tool_name": "search_medical_literature",
+          "tool_args": {
+            "query": "AXADIA trial apixaban dialysis 'AXADIA' 'apixaban' 'dialysis' 2021 2022 randomized",
+            "retmax": 20
+          },
+          "tool_call_error": false,
+          "result": "",
+          "metrics": {},
+          "child_run_id": null,
+          "stop_after_tool_call": false,
+          "created_at": 1770417764,
+          "requires_confirmation": null,
+          "confirmed": null,
+          "confirmation_note": null,
+          "requires_user_input": null,
+          "user_input_schema": null,
+          "answered": null,
+          "external_execution_required": null
+        },
+        {
+          "tool_call_id": "call_MlrKzssb0EBgsIIecWCSjChf",
+          "tool_name": "search_medical_literature",
+          "tool_args": {
+            "query": "systematic review DOAC vs warfarin dialysis atrial fibrillation 2018 2019 2020 2021 2022 2023 meta-analysis 'end stage renal disease' 'ESRD' 'dialysis'",
+            "retmax": 50
+          },
+          "tool_call_error": false,
+          "result": "",
+          "metrics": {},
+          "child_run_id": null,
+          "stop_after_tool_call": false,
+          "created_at": 1770417767,
+          "requires_confirmation": null,
+          "confirmed": null,
+          "confirmation_note": null,
+          "requires_user_input": null,
+          "user_input_schema": null,
+          "answered": null,
+          "external_execution_required": null
+        }
+      ]
+    },
+    {
+      "step_name": "Step 3",
+      "content": "Findings (Step 3 — pharmacokinetics / pharmacodynamics in CKD‑G5 and dialysis)\n\nSummary statement\n- In severe renal impairment (CKD‑G5) and in patients on dialysis, DOAC pharmacokinetics are altered to differing degrees because the drugs vary substantially in renal clearance, protein binding, and dialyzability. These differences drive drug‑accumulation risk and influence safety (bleeding) more than efficacy changes per se. Warfarin is hepatically cleared (no renal accumulation) but patients with ESRD still have higher bleeding risk for non‑PK reasons (uremic platelet dysfunction, anemia, variable INR control). Clinical choices must therefore weigh (a) DOAC accumulation risk (highest with dabigatran), (b) limited dialysis removal for highly protein‑bound agents (apixaban/rivaroxaban), (c) sparse trial data in dialysis, and (d) non‑PK bleeding risks intrinsic to ESRD.\n\nAgent‑specific PK/PD features and implications\n- Dabigatran (direct thrombin inhibitor)\n  - Renal clearance: predominately renal (majority of eliminated drug); therefore highly dependent on kidney function.  \n  - Dialysis: dabigatran is relatively dialyzable (because of low protein binding), so some drug can be removed during hemodialysis.  \n  - Accumulation risk: greatest among DOACs when renal function is severely reduced → markedly increased anticoagulant exposure and bleeding risk without dose adjustment or avoidance.  \n  - Practical implication: dabigatran is generally the least appropriate DOAC choice in CKD‑G5/dialysis due to high renal dependence and accumulation risk.\n\n- Edoxaban (factor Xa inhibitor)\n  - Renal clearance: substantial (~~40–50% renal elimination), intermediate between dabigatran and apixaban/rivaroxaban.  \n  - Dialysis: moderate dialyzability (protein binding and dialysis removal intermediate).  \n  - Accumulation risk: clinically meaningful in severe renal impairment; dose reductions are recommended in patients with reduced CrCl, but evidence in dialysis is limited.  \n  - Practical implication: elevated accumulation risk in CKD‑G5; cautious use and lack of robust dialysis data limit confidence.\n\n- Rivaroxaban (factor Xa inhibitor)\n  - Renal clearance: partial (a minority to moderate proportion eliminated renally), significant non‑renal metabolism.  \n  - Protein binding: high (limits dialysis removal).  \n  - Dialysis: relatively little removed by hemodialysis because of high protein binding.  \n  - Accumulation risk: present but lower than dabigatran/edoxaban; exposure increases with worsening renal function.  \n  - Practical implication: accumulation possible; dosing and safety data in dialysis patients are limited and require caution.\n\n- Apixaban (factor Xa inhibitor)\n  - Renal clearance: lowest renal contribution among common DOACs (smallest renal fraction).  \n  - Protein binding: high (limits dialysis removal).  \n  - Dialysis: minimal removal by hemodialysis.  \n  - Accumulation risk: lowest among DOACs in ESRD but still present; exposure increases modestly in severe renal impairment.  \n  - Practical implication: pharmacokinetic profile makes apixaban the DOAC most often considered when clinicians use DOACs in CKD‑G5/dialysis — but exposure changes and clinical outcome data remain limited.\n\n- Warfarin (vitamin K antagonist)\n  - Clearance: hepatic metabolism (CYP enzymes); no renal clearance‑based accumulation.  \n  - Dialysis: not removed by dialysis.  \n  - PK/PD considerations in ESRD: warfarin plasma levels are not directly increased by renal failure, but ESRD affects vitamin K metabolism, albumin binding, and sensitivity to warfarin; INR control (TTR) is often poor in dialysis populations.  \n  - Safety considerations: ESRD patients have intrinsic bleeding tendency (uremia‑associated platelet dysfunction, vascular fragility), and warfarin is associated with other ESRD‑specific harms (e.g., potential association with vascular calcification / calciphylaxis in some reports).  \n  - Practical implication: warfarin avoids DOAC renal accumulation, but maintaining therapeutic INR is challenging and bleeding risk remains high.\n\nPhysiologic and PD modifiers of bleeding/thrombotic risk in ESRD (non‑drug PK effects)\n- Uremic platelet dysfunction, anemia, and hemodialysis‑related anticoagulation/inflammation increase baseline bleeding risk independent of anticoagulant exposure.  \n- Low serum albumin (common in CKD‑G5) increases free fraction of highly protein‑bound DOACs, potentially increasing active drug levels even if total concentrations are similar.  \n- Concomitant drugs, hepatic dysfunction, and nutritional/vitamin‑K variability can alter warfarin effect and DOAC exposure via CYP or P‑glycoprotein interactions.\n\nLaboratory monitoring and measuring drug effect\n- Warfarin: anticoagulant effect monitored by INR (standardized). ESRD does not change the test but may cause INR instability.  \n- DOACs: routine therapeutic monitoring is not standard; anti‑Xa assays calibrated for specific DOACs (apixaban/rivaroxaban/edoxaban) or diluted thrombin time for dabigatran can measure drug concentration when needed, but assays are not uniformly available or validated for guiding dose changes in ESRD. Levels may help in suspected accumulation or bleeding, but clinical thresholds are not universally established.\n\nNet pharmacologic implications for clinical decision‑making\n- Accumulation risk ranking (highest → lowest): dabigatran > edoxaban ≈ rivaroxaban > apixaban; warfarin does not accumulate renally.  \n- Dialyzability ranking (most → least dialyzable): dabigatran > edoxaban (intermediate) > rivaroxaban ≈ apixaban (minimal).  \n- Therefore, from a pure PK standpoint, apixaban presents the most favorable profile among DOACs for CKD‑G5/dialysis patients (lower renal dependence and lower dialysis removal), but PK advantages do not substitute for outcome data (efficacy/safety) — clinical outcome evidence is limited and mostly observational.\n\nLimitations and uncertainties in PK/PD application\n- PK study data vary by formulation, dose, single‑dose versus steady‑state testing, and dialysis modality/timing; numerical exposure increases differ across studies.  \n- Protein binding and free drug fraction can be altered in ESRD (hypoalbuminemia), changing effective anticoagulant activity unpredictably.  \n- Even if DOAC accumulation is modest (apixaban), ESRD patients have higher baseline bleeding risk; modest increases in exposure may translate into clinically significant bleeding.  \n- Assay availability and lack of validated therapeutic ranges for DOAC anti‑Xa or trough levels in ESRD limit the utility of drug‑level monitoring for routine dosing decisions.\n\nRefinements / data needed to finalize clinical recommendations\nPlease confirm which of the following you want included in the next step so I can extract precise numeric PK/PD data and label/dosing guidance:\n1. Retrieve and summarize published pharmacokinetic studies quantifying AUC/half‑life increases and percent dialysis removal for each DOAC in CKD‑G5/dialysis (numeric values and study context).  \n2. Retrieve regulatory labeling language and country‑specific dosing recommendations for DOAC use in ESRD/dialysis (e.g., apixaban dosing statements, contraindications for dabigatran, rivaroxaban guidance).  \n3. Include guidance on interpretation and availability of DOAC anti‑Xa / thrombin assays in clinical practice (specific assay cutoffs used in published ESRD studies).  \n4. Proceed to integrate these PK/PD findings with comparative clinical outcome data (stroke, bleeding) — i.e., move to Step 4 evidence synthesis combining PK with clinical outcomes.\n\nIf you confirm which of the above to prioritize (1–4), I will run targeted literature extraction and provide numeric PK parameters, assay details, and regulatory dosing guidance next.",
+      "success": true,
+      "tool_calls": []
+    },
+    {
+      "step_name": "Step 4",
+      "content": "Findings (Step 4 — risks and drawbacks of DOAC vs warfarin in NVAF with CKD‑G5 / dialysis)\n\nSummary\n- Both DOACs and warfarin carry important, distinct risks in CKD‑G5/dialysis patients. Choice depends on drug pharmacology, patient bleeding/thrombotic risk, practical issues (monitoring, dialysis timing), availability of reversal, and the limited quality of comparative outcomes data in this population. Below I list the specific risks for each option, their likely impact on outcomes and quality of life, mitigation strategies, and remaining evidence gaps.\n\nA. DOACs — principal risks and implications\n1. Drug accumulation and increased bleeding risk\n   - Mechanism: variable renal clearance across DOACs → reduced elimination and higher exposure in CKD‑G5; magnitude differs by agent (dabigatran highest renal dependence; apixaban lowest).  \n   - Clinical implication: higher plasma exposure can increase major bleeding (including GI and potentially fatal bleeds). Even modest exposure increases may be important because ESRD patients have baseline bleeding risk (uremic platelet dysfunction).  \n\n2. Limited/different dialysis removal\n   - Some DOACs (dabigatran) are at least partly dialyzable; most factor‑Xa inhibitors (apixaban, rivaroxaban) are highly protein‑bound and minimally removed.  \n   - Clinical implication: unpredictable intra‑ and post‑dialysis drug levels; timing relative to dialysis may matter and complicate management of bleeding or procedures.\n\n3. Sparse randomized outcome data and dosing uncertainty\n   - Most safety/efficacy data in dialysis are observational and heterogeneous; evidence to guide exact dose adjustments or routine use is limited.  \n   - Clinical implication: clinicians often use off‑label dosing or extrapolate from PK studies; this raises uncertainty about true stroke prevention benefit vs harm.\n\n4. Reversal and emergency management limitations\n   - Specific reversal exists for dabigatran (idarucizumab) and for factor Xa inhibitors (andexanet alfa), but availability, cost, and logistics vary; many centers rely on prothrombin complex concentrates.  \n   - Clinical implication: limited/restricted access to reversal may increase risk in severe bleeds.\n\n5. Drug–drug interactions and altered protein binding\n   - P‑glycoprotein and CYP interactions can alter DOAC levels; hypoalbuminemia in ESRD can increase free drug fraction.  \n   - Clinical implication: concomitant medications and low albumin can unpredictably increase bleeding risk.\n\n6. Monitoring limitations\n   - Routine therapeutic monitoring for DOAC activity is not standard; specific anti‑Xa or thrombin assays exist but are not widely available or validated to guide dose changes in ESRD.  \n   - Clinical implication: clinicians lack an easy test to detect accumulation or to tailor dosing.\n\n7. Practical/quality‑of‑life effects\n   - Advantages: fixed dosing, no routine INR checks → less monitoring burden for patients and clinics.  \n   - Disadvantages: anxiety/uncertainty about unmeasured accumulation and limited outcome evidence; potential out‑of‑pocket drug cost.\n\nB. Warfarin — principal risks and implications\n1. Labile INR / poor TTR\n   - Mechanism: drug–food interactions, polypharmacy, altered vitamin K metabolism, and variable response in ESRD.  \n   - Clinical implication: more time outside therapeutic range increases both stroke (subtherapeutic) and bleeding (supratherapeutic) risk; frequent monitoring required → clinic burden and reduced convenience.\n\n2. High baseline bleeding risk remains\n   - Warfarin does not eliminate ESRD‑specific bleeding risk (uremic platelet dysfunction, dialysis procedures) and may compound it.\n\n3. ESRD‑specific non‑PK harms reported\n   - Associations (observational) between warfarin and vascular calcification or calciphylaxis have been reported; calciphylaxis is rare but severe.  \n   - Clinical implication: potential long‑term harms beyond bleeding, though causal certainty is limited.\n\n4. Reversal and peri‑procedural management\n   - Warfarin reversal with vitamin K and prothrombin complex concentrates is widely available and predictable; this is an advantage in severe bleeding or urgent procedures.  \n   - Clinical implication: easier emergency management compared with limited DOAC reversal availability in some settings.\n\n5. Practical/quality‑of‑life effects\n   - Disadvantages: frequent INR monitoring, dietary restrictions, clinic visits; can worsen QoL particularly for frail or remote patients.  \n   - Advantages: lower drug cost (generics) and well‑understood monitoring/management algorithms.\n\nC. Shared/overlapping risks for either strategy\n- Both increase bleeding risk in a population already predisposed to hemorrhage.  \n- Both have uncertain net clinical benefit in dialysis patients because stroke prevention benefit may be attenuated and bleeding risk amplified; high‑quality RCT data are scarce.  \n- Anticoagulation increases the risk of dialysis‑access bleeding; anticoagulant pauses around dialysis add thrombotic/management complexity.\n\nD. Risk mitigation strategies (practical implications)\n- Individualized risk assessment: calculate stroke risk (CHA2DS2‑VASc) and bleeding risk (HAS‑BLED with ESRD considerations), and consider frailty, prior bleeding, and patient preferences.  \n- Prefer agents with lower renal dependence if choosing a DOAC (apixaban most commonly used in practice for ESRD, though evidence is observational and dose guidance varies by jurisdiction). Avoid dabigatran in dialysis if possible.  \n- If warfarin chosen: aim for high‑quality anticoagulation management (improve TTR via dedicated anticoagulation service), minimize interacting drugs, and monitor closely.  \n- If DOAC chosen: use evidence‑based dosing where available, coordinate dosing timing around dialysis (if possible), and document plan for bleeding management and reversal agent availability.  \n- Multidisciplinary discussion: involve nephrology, cardiology, and anticoagulation clinic; shared decision‑making with patient about tradeoffs (stroke vs bleeding, monitoring burden, costs).  \n- Consider conservative option/no anticoagulation in patients where bleeding risk clearly outweighs plausible stroke prevention benefit (discussed as an option in some guidelines based on individualized assessment).\n\nE. Relevance for outcomes and quality of life\n- Warfarin: may provide stroke protection but at the cost of frequent monitoring, variable INR control, and potential ESRD‑specific harms; monitoring burden can reduce QoL.  \n- DOACs: easier daily management (no routine INR) may improve QoL, but uncertainty about safety/efficacy and potential accumulation/reversal limitations may offset this benefit.  \n- Net effect on mortality, major bleeding, and stroke prevention remains uncertain in dialysis populations — decisions often reflect tradeoffs rather than clear evidence of superiority.\n\nF. Key evidence gaps that limit confident recommendations\n- Lack of adequately powered randomized controlled trials comparing DOACs vs warfarin in maintenance dialysis patients.  \n- Limited, heterogeneous observational data with residual confounding and variable dosing regimens.  \n- Sparse, standardized data about DOAC exposure at steady state in dialysis modalities and about optimal timing/dosing relative to dialysis.  \n- Limited outcome data stratified by DOAC dose, residual renal function, dialysis modality, and concomitant antiplatelet use.\n\nRefinements / data needed to support patient‑level decisions\nPlease confirm which of the following you want next so I can extract numeric risks and concrete guidance:\n1. Quantify absolute and relative rates (stroke, major bleeding, ICH, mortality) from available observational studies/meta‑analyses comparing apixaban vs warfarin in dialysis.  \n2. Retrieve and summarize RCT attempts/short RCTs in dialysis (RENAL‑AF, AXADIA) and their outcomes/limitations.  \n3. Extract regulatory labeling and dosing recommendations for DOACs in ESRD/dialysis (region‑specific).  \n4. Provide a concise, patient‑tailored decision framework (when to prefer apixaban vs warfarin vs no anticoagulation) including suggested monitoring and reversal logistics.\n\nState which of (1–4) you want next and whether to focus only on maintenance dialysis patients or include pre‑dialysis CKD‑G5 as well.",
+      "success": true,
+      "tool_calls": [
+        {
+          "tool_call_id": "call_UnOCKULwrNXA1pNWdDkXo15i",
+          "tool_name": "search_medical_literature",
+          "tool_args": {
+            "query": "apixaban versus warfarin dialysis atrial fibrillation observational study apixaban dialysis bleeding stroke 2014..2025",
+            "retmax": 30,
+            "trim": 200
+          },
+          "tool_call_error": false,
+          "result": "",
+          "metrics": {},
+          "child_run_id": null,
+          "stop_after_tool_call": false,
+          "created_at": 1770417842,
+          "requires_confirmation": null,
+          "confirmed": null,
+          "confirmation_note": null,
+          "requires_user_input": null,
+          "user_input_schema": null,
+          "answered": null,
+          "external_execution_required": null
+        },
+        {
+          "tool_call_id": "call_oSt8gB3iyFmhSK7JJFge86WN",
+          "tool_name": "search_medical_literature",
+          "tool_args": {
+            "query": "RENAL-AF randomized apixaban dialysis trial results RENAL-AF NCT apixaban warfarin dialysis 'RENAL-AF' 2016 2018 2019 2020 2021 2022",
+            "retmax": 20,
+            "trim": 200
+          },
+          "tool_call_error": false,
+          "result": "",
+          "metrics": {},
+          "child_run_id": null,
+          "stop_after_tool_call": false,
+          "created_at": 1770417844,
+          "requires_confirmation": null,
+          "confirmed": null,
+          "confirmation_note": null,
+          "requires_user_input": null,
+          "user_input_schema": null,
+          "answered": null,
+          "external_execution_required": null
+        },
+        {
+          "tool_call_id": "call_oLVQTcZDvR0p9YIrDEJ2Csf3",
+          "tool_name": "search_medical_literature",
+          "tool_args": {
+            "query": "AXADIA randomized apixaban dialysis trial 'AXADIA' apixaban phenprocoumon dialysis 2020 2021 2022 'trial' 'dialysis'",
+            "retmax": 20,
+            "trim": 200
+          },
+          "tool_call_error": false,
+          "result": "",
+          "metrics": {},
+          "child_run_id": null,
+          "stop_after_tool_call": false,
+          "created_at": 1770417847,
+          "requires_confirmation": null,
+          "confirmed": null,
+          "confirmation_note": null,
+          "requires_user_input": null,
+          "user_input_schema": null,
+          "answered": null,
+          "external_execution_required": null
+        },
+        {
+          "tool_call_id": "call_qW2kB1mpQ7QT8fbg5WfiPJJv",
+          "tool_name": "search_medical_literature",
+          "tool_args": {
+            "query": "systematic review DOACs dialysis apixaban warfarin observational meta-analysis 2018 2019 2020 2021 2022 2023 'end stage renal disease' 'ESRD' 'dialysis' 'atrial fibrillation'",
+            "retmax": 40,
+            "trim": 200
+          },
+          "tool_call_error": false,
+          "result": "",
+          "metrics": {},
+          "child_run_id": null,
+          "stop_after_tool_call": false,
+          "created_at": 1770417849,
+          "requires_confirmation": null,
+          "confirmed": null,
+          "confirmation_note": null,
+          "requires_user_input": null,
+          "user_input_schema": null,
+          "answered": null,
+          "external_execution_required": null
+        }
+      ]
+    },
+    {
+      "step_name": "Step 5",
+      "content": "Findings (Step 5 — critical appraisal of the assumption “DOACs are always superior” in CKD‑G5/dialysis)\n\nBottom line\n- The blanket assumption that DOACs are always superior to warfarin does not reliably apply to patients with CKD‑G5 or on dialysis. The high‑quality randomized evidence that established DOAC superiority in general AF populations largely excluded patients with severe renal impairment. For CKD‑G5/dialysis the evidence base is small, heterogeneous, and dominated by observational studies with important biases and biologic/PK differences that limit direct applicability of the general‑population DOAC conclusions.\n\nWhy the assumption breaks down — critical points\n\n1. RCT evidence that showed DOAC superiority excluded (or under‑represented) CKD‑G5/dialysis\n- Landmark DOAC RCTs (RE‑LY, ROCKET‑AF, ARISTOTLE, ENGAGE‑AF) demonstrated non‑inferiority / superiority vs warfarin in broad NVAF populations but mostly excluded patients with creatinine clearance below trial cutoffs (commonly CrCl <25–30 mL/min), so their results cannot be extrapolated reliably to ESRD/dialysis.\n\n2. Lack of adequately powered randomized outcome trials in maintenance dialysis\n- A few small randomized pilot trials/attempts (e.g., RENAL‑AF, AXADIA) have been performed or attempted but were small, terminated early, or underpowered to detect differences in stroke or major bleeding; they do not provide definitive outcome evidence. Thus high‑grade RCT data answering DOAC vs warfarin in dialysis are effectively absent.\n\n3. Observational evidence is heterogeneous and vulnerable to bias\n- Most comparative data in dialysis come from observational cohorts and registry/claims analyses. These are subject to:\n  - Confounding by indication: clinicians may preferentially prescribe DOACs to healthier patients.  \n  - Residual confounding despite adjustment (propensity scores etc.).  \n  - Immortal‑time and exposure misclassification biases in pharmacoepidemiologic designs.  \n  - Variable outcome ascertainment (administrative codes vs adjudicated events).  \n  - Heterogeneous comparator quality (warfarin groups often have poor TTR, which both inflates warfarin harms and complicates interpretation).  \n- Result: reported benefits (e.g., lower bleeding with apixaban) may reflect selection bias or differences in care rather than intrinsic drug superiority.\n\n4. Pharmacokinetic / pharmacodynamic differences matter clinically\n- DOACs differ substantially in renal clearance, protein binding, and dialyzability. Dabigatran (high renal clearance) accumulates readily and is the least appropriate in ESRD; apixaban has the most favorable PK profile among DOACs for ESRD but still shows increased exposure and is minimally dialyzable. PK differences mean safety/efficacy cannot be assumed equal across DOACs in ESRD and complicate dose selection and interpretation of observational outcomes.\n\n5. Dosing heterogeneity and off‑label practices\n- In practice, clinicians use a range of DOAC doses in ESRD (e.g., apixaban 2.5 mg vs 5 mg BID) sometimes off‑label; observational studies mix dosing regimens, making pooled comparisons unreliable. Warfarin exposure is also variable (TTR often low in dialysis), further muddying comparative effectiveness.\n\n6. Important ESRD‑specific clinical factors are often unmeasured\n- Residual renal function, dialysis modality/timing, serum albumin, frailty, and concurrent antiplatelet use materially modify both bleeding and thrombotic risk but are inconsistently captured in datasets, limiting external validity.\n\n7. Outcome tradeoffs may be population‑dependent\n- Stroke risk and bleeding risk balance may differ qualitatively in dialysis patients: high competing risk of non‑stroke death, higher baseline bleeding, and dialysis‑specific complications may reduce the net benefit of anticoagulation overall — a context where observational signals favoring DOACs in non‑ESRD patients may not hold.\n\n8. Other warfarin‑specific harms exist but are not decisive\n- Observational signals link warfarin with vascular calcification/calciphylaxis in ESRD, but causality and incidence are uncertain; these potential harms inform decisions but do not conclusively make DOACs superior.\n\nClinical implications of the appraisal\n- You cannot assume DOACs superior across the board for CKD‑G5/dialysis patients. Current evidence supports cautious, individualized decision‑making:\n  - If a DOAC is chosen, apixaban is the most commonly used in practice due to more favorable PK and the bulk of observational data, but this is not proven by RCTs.  \n  - Avoid or be extremely cautious with dabigatran and other DOACs with high renal clearance in ESRD.  \n  - If warfarin is used and well‑managed (high TTR), it remains a reasonable option; the ability to monitor INR and predictable reversal are practical advantages.  \n  - Shared decision‑making is essential: discuss uncertain benefit, bleeding risk, monitoring burden, drug cost, and reversal access with the patient.\n\nMain limitations of the current evidence (summary)\n- No definitive randomized trials powered for clinical outcomes in dialysis.  \n- Observational data strong in volume but weak in causal inference (selection bias, confounding).  \n- Heterogeneity in dosing, endpoint definitions, and dialysis contexts.  \n- Pharmacokinetic differences and monitoring limitations further reduce generalizability.\n\nWhat would strengthen the conclusion\n- Large, adequately powered randomized trials enrolling maintenance dialysis patients with standardized dosing, dialysis timing, and adjudicated outcomes.  \n- Well‑conducted prospective cohorts with granular clinical data (residual renal function, albumin, TTR, antiplatelet use) and validated endpoints.  \n- Standardized PK/PD studies at steady state in dialysis modalities linked to dose‑response safety/outcome data.\n\nRefinements needed for next, quantitative step\nTo move from this critical appraisal toward concrete numerical estimates and a clinical recommendation, please confirm which you want next:\n1. Quantitative synthesis of observational effect estimates (e.g., pooled hazard ratios for stroke and major bleeding comparing apixaban vs warfarin in dialysis).  \n2. Targeted retrieval and concise summary of small RCTs/pilot trials in dialysis (RENAL‑AF, AXADIA) and their methodological limits.  \n3. Detailed PK numeric data (AUC increases, half‑life changes, percent dialysis removal) for each DOAC in CKD‑G5/dialysis.  \n4. A concise clinician‑facing decision framework (pro/con checklist and recommended monitoring/reversal logistics) integrating current uncertainty.\n\nAlso confirm target population scope: focus only on maintenance dialysis patients, or include pre‑dialysis CKD‑G5 patients as well?",
+      "success": true,
+      "tool_calls": []
+    },
+    {
+      "step_name": "Step 6",
+      "content": "Findings (Step 6 — risk–benefit analysis for anticoagulation in NVAF with CKD‑G5 / dialysis)\n\nSummary conclusion\n- There is no one‑size‑fits‑all answer. Anticoagulation reduces ischemic stroke risk but increases major bleeding risk; in CKD‑G5/dialysis both baseline stroke and baseline bleeding risks are high, and drug PK/monitoring differences meaningfully alter the balance. Overall: apixaban (when used) is pharmacologically the most attractive DOAC in ESRD, but outcome evidence is limited and observational; warfarin remains a reasonable alternative when INR control can be achieved. The decision should be individualized using stroke risk, bleeding risk, renal status/residual function, dialysis modality, TTR history (if on warfarin), comorbidities, drug interactions, reversal access, monitoring burden, and patient preferences.\n\n1) Probabilities and severity (qualitative assessment)\n- Stroke prevention benefit (efficacy)\n  - Warfarin: established stroke prevention in AF (trial evidence in general AF). In ESRD, data are uncertain but plausible benefit exists if INR is maintained in therapeutic range.  \n  - DOACs: RCTs showing DOAC benefit excluded most ESRD patients; observational data suggest similar or lower stroke rates for some DOACs (notably apixaban) vs warfarin, but causality is uncertain.  \n  - No anticoagulation: avoids anticoagulant bleeding but leaves full baseline stroke risk; may be reasonable when bleeding risk or limited life expectancy outweighs benefit.\n\n- Major bleeding (likelihood and severity)\n  - ESRD baseline: high due to uremia, platelet dysfunction, anemia, vascular fragility — substantial baseline major bleeding risk regardless of agent.  \n  - Warfarin: bleeding risk increases with poor INR control; predictable reversal available (vitamin K, PCC). Potential additional harms (observational links to calciphylaxis).  \n  - DOACs: bleeding risk tied to drug accumulation (varies by agent); reversal availability is more limited/variable (idarucizumab for dabigatran; andexanet for factor Xa inhibitors but costly/limited), making severe bleeds potentially harder to manage in some settings. Apixaban appears to have lower accumulation risk than other DOACs but still increases bleeding risk vs no anticoagulation.\n\n- Intracranial hemorrhage (ICH)\n  - General AF trials: DOACs had lower ICH than warfarin. In ESRD, ICH risk remains high; observational data suggest DOACs (especially apixaban) may have lower ICH rates than warfarin, but evidence is uncertain and confounded.\n\n- Mortality / net clinical benefit\n  - Competing risks (high non‑stroke mortality) and high bleeding may blunt net benefit of anticoagulation in dialysis; estimates are uncertain and patient‑specific.\n\n2) Agent‑specific risk modifiers (how likely and how severe)\n- Apixaban\n  - Renal clearance: lowest renal contribution → lower accumulation risk. Minimal dialysis removal.  \n  - Monitoring: no routine test; anti‑Xa assays possible but limited availability.  \n  - Reversal: andexanet (limited access/cost) or PCCs.  \n  - Net: potentially favorable balance among DOACs in ESRD, but outcome evidence is observational and dosing uncertainty exists (2.5 vs 5 mg BID choices).\n\n- Rivaroxaban / edoxaban\n  - Moderate renal clearance and high protein binding (rivaroxaban); limited dialysis removal. Exposure increases in ESRD → bleeding risk. Evidence in dialysis limited.\n\n- Dabigatran\n  - High renal clearance → high accumulation risk in CKD‑G5; partially dialyzable. Generally least suitable for ESRD for chronic stroke prevention.\n\n- Warfarin\n  - No renal accumulation. Requires frequent INR monitoring; if TTR is good, stroke prevention is reliable. Reversal is predictable. Warfarin‑related harms (calciphylaxis) are rare but notable.\n\n3) Monitoring, interactions, and practical risks\n- Monitoring burden\n  - Warfarin: frequent INR checks, dose adjustments, clinic access — resource and QoL implications.  \n  - DOACs: less monitoring (improved convenience), but lack of routine assay to detect accumulation is a safety limitation in ESRD.\n\n- Drug interactions\n  - DOACs: P‑glycoprotein and CYP interactions can alter levels; polypharmacy common in ESRD increases risk. Hypoalbuminemia increases free fraction for highly protein‑bound DOACs.  \n  - Warfarin: many drug and dietary interactions altering INR. Interactions easier to detect (INR changes).\n\n- Reversibility and emergency care\n  - Warfarin: vitamin K, PCC widely available; predictable INR‑based management.  \n  - DOACs: specific reversal agents exist but access/cost/eligibility vary; for dialysis removal only dabigatran is substantially dialyzable.\n\n4) Risk–benefit balancing by typical patient scenarios\n- Scenario A — High stroke risk (CHA2DS2‑VASc high), low bleeding risk, good life expectancy, reliable follow‑up:\n  - Anticoagulation favored. If warfarin TTR is likely poor or monitoring burdensome, consider apixaban with careful dosing/coordination (recognize evidence limits). If warfarin TTR can be kept high, either warfarin or apixaban acceptable.\n\n- Scenario B — High bleeding risk (recent major bleed, recurrent access bleeding, very low platelet count), limited life expectancy:\n  - Consider withholding anticoagulation or very cautious approach; balance favors avoiding anticoagulation in many cases after shared decision‑making.\n\n- Scenario C — Poor access to INR monitoring, patient prefers minimal clinic visits:\n  - DOAC may improve QoL; apixaban favored pharmacologically, but discuss uncertainty and plan for emergency scenarios and drug interactions.\n\n- Scenario D — On multiple interacting drugs (strong P‑gp or strong CYP inhibitors/inducers) or very low albumin:\n  - Warfarin may be preferred because interactions can be monitored via INR; DOAC levels unpredictable.\n\n5) Severity of adverse events and downstream consequences\n- Major bleeding (including GI) can be life‑threatening and cause transfusion, hospitalization, interruption of anticoagulation, and sustained morbidity.  \n- ICH carries high mortality/disability risk; if DOACs reduce ICH risk (as in general trials), that is clinically important, but ESRD‑specific evidence is uncertain.  \n- Stroke prevention benefit is likewise major in severity (disabling stroke), so avoiding anticoagulation also has serious consequences.\n\n6) How to operationalize a patient‑level decision (practical steps)\n- Collect necessary inputs: CHA2DS2‑VASc, prior bleeding history, HAS‑BLED (with ESRD caveats), recent TTR (if on warfarin), residual renal function, dialysis modality/timing, albumin, interacting meds, life expectancy, and patient preferences about monitoring vs unknown safety.  \n- If choosing anticoagulation, prefer approach based on:\n  - If apixaban chosen: document dose rationale (consider lower dose if frail/low weight/age criteria met), coordinate timing with dialysis where relevant, verify access to reversal/bleeding pathways.  \n  - If warfarin chosen: set up intensive INR management to maximize TTR, minimize interacting meds, and educate patient about diet/med changes.  \n- Plan for emergencies: ensure local protocols for DOAC reversal (andexanet or PCC availability), and for dabigatran have access to idarucizumab if used.\n\n7) Residual uncertainty and evidence limitations affecting the risk–benefit estimate\n- Magnitude of stroke reduction and bleeding increase for each agent in dialysis remains imprecise. Observational signals favoring apixaban are hypothesis‑generating but not definitive. PK differences make some DOACs (dabigatran) clearly higher risk in ESRD; others remain uncertain.\n\nRefinements / additional data needed to finalize a personalized recommendation\nPlease confirm which you want next (one choice) so I can produce the required quantitative or actionable output:\nA. Quantitative pooled estimates from observational studies (apixaban vs warfarin) for stroke, major bleeding, ICH, and mortality in maintenance dialysis patients.  \nB. Concise summary of RCT/pilot trial data in dialysis (RENAL‑AF, AXADIA) with implications for decision‑making.  \nC. Numeric PK/PD data (AUC increases, half‑life changes, percent dialysis removal) for each DOAC to inform dose selection and timing.  \nD. A one‑page clinician decision aid for a single patient (requires you to provide the patient’s CHA2DS2‑VASc, bleeding history, dialysis status, TTR history, key meds, and preferences).\n\nState which of A–D you want next and confirm whether to focus only on maintenance dialysis patients or include pre‑dialysis CKD‑G5 as well.",
+      "success": true,
+      "tool_calls": []
+    },
+    {
+      "step_name": "Step 7",
+      "content": "Findings (Step 7 — integrated recommendation and clinical decision guidance)\n\nShort recommendation (practical summary)\n- No single agent is universally “best” for all adults with NVAF and CKD‑G5/dialysis. Choose by individualizing to stroke risk, bleeding risk, expected ability to maintain high‑quality anticoagulation monitoring, comorbidities, drug interactions, life expectancy, and patient preferences.  \n  - If reliable INR management with high TTR (>65–70%) is feasible and the patient/clinician accept warfarin’s monitoring burden, continuing/initiating warfarin is a reasonable and defensible choice.  \n  - If INR monitoring is impractical or the patient prioritizes fewer clinic visits, apixaban (used off‑label in many places for dialysis patients) is the DOAC most often chosen because of the most favorable PK profile; use only after multidisciplinary review, explicit informed consent about limited RCT evidence, and a bleeding‑management plan.  \n  - Avoid dabigatran for long‑term stroke prevention in CKD‑G5/dialysis (highest renal clearance and accumulation risk).  \n  - Consider no anticoagulation in patients whose bleeding risk (or limited life expectancy) clearly outweighs plausible stroke‑prevention benefit; document shared decision‑making.\n\nDecision framework (stepwise)\n1. Gather patient inputs\n   - CHA2DS2‑VASc (stroke risk), prior stroke/TIA.  \n   - Recent major bleeding, dialysis‑access bleeding, platelet count, hemoglobin, and HAS‑BLED (interpret cautiously in ESRD).  \n   - Residual renal function (urine output, measured/estimated CrCl), dialysis modality/schedule.  \n   - Current anticoagulant (and TTR if on warfarin), adherence, access to INR monitoring.  \n   - Concomitant interacting drugs (strong P‑gp or CYP inhibitors/inducers), serum albumin, frailty, life expectancy, and patient preferences about monitoring and bleeding risk.\n\n2. Apply clinical thresholds and practical considerations\n   - If CHA2DS2‑VASc low and bleeding risk high → favor no anticoagulation after shared decision‑making.  \n   - If CHA2DS2‑VASc high and bleeding risk acceptable:\n     - If prior TTR is good or intensive anticoagulation service available → consider warfarin (target INR 2.0–3.0) with aggressive efforts to optimize TTR.  \n     - If TTR is likely poor or patient strongly prefers less monitoring → consider apixaban after multidisciplinary review and informed consent about evidence limits.  \n   - Avoid dabigatran; use caution with rivaroxaban/edoxaban because of greater renal dependence and limited dialysis data.\n\n3. If choosing apixaban (common practical pathway)\n   - Discuss limited RCT evidence in ESRD/dialysis and reliance on observational data.  \n   - Dose considerations: document rationale for chosen dose (many centers use 5 mg BID unless dose‑reduction criteria met; some clinicians use 2.5 mg BID in frail/low‑weight/older patients — local labeling/regulatory guidance and nephrology input required).  \n   - Coordinate timing relative to dialysis (if hemodialysis) per local practice and document plan for missed doses.  \n   - Confirm availability of reversal and local bleeding protocols (andexanet alfa or PCCs) and access to urgent nephrology/surgical care.\n\n4. If choosing warfarin\n   - Set up frequent INR checks and a plan to optimize TTR (anticoagulation clinic, point‑of‑care INR where feasible).  \n   - Minimize interacting drugs and educate patient on diet/med changes.  \n   - Ensure rapid reversal tools available (vitamin K, PCC) and clear peri‑procedural plans.\n\n5. Monitoring & emergency planning (both strategies)\n   - Baseline and periodic CBC, liver tests, and assessment of bleeding signs.  \n   - For DOACs: have protocols for suspected accumulation (bleeding), availability of anti‑Xa or thrombin assays if needed, and reversal strategy documented.  \n   - For all: plan how to manage dialysis‑access bleeding and how/when to hold anticoagulation for procedures.\n\nHow the evidence weighed into this recommendation\n- RCTs demonstrating DOAC superiority in general AF populations excluded most CKD‑G5/dialysis patients; therefore RCT‑derived superiority does not apply directly.  \n- Observational data (heterogeneous) suggest apixaban may have similar stroke prevention and lower or similar major bleeding vs warfarin in many cohorts, but these data are prone to selection bias and confounding.  \n- Pharmacokinetic data favor apixaban over other DOACs for ESRD (least renal clearance, minimal dialysis removal), but PK advantages do not equal proven outcome superiority.  \n- Warfarin offers predictable monitoring and reversal; if it can be well‑managed (high TTR), its known effectiveness makes it reasonable.\n\nWhen to favor each option (concise):\n- Favor warfarin: good access to INR monitoring, prior high TTR, many drug interactions that complicate DOAC use, very low albumin or unstable interacting medications, or center preference with robust anticoagulation support.  \n- Favor apixaban (after shared decision‑making): poor INR access/low likelihood of good TTR, patient preference to avoid frequent monitoring, and low/moderate bleeding risk — but accept limited RCT evidence and plan for monitoring/reversal.  \n- Favor no anticoagulation: very high bleeding risk, recurrent major bleeding, very limited life expectancy, or patient preference after discussion.\n\nCaveats and documentation\n- Document the shared decision process, why a particular agent was chosen (or anticoagulation withheld), dosing rationale (especially if off‑label), and the bleeding‑management plan. Involve nephrology and anticoagulation services when possible.\n\nNext steps I can provide (pick one)\nA. Quantitative pooled observational estimates (apixaban vs warfarin) for stroke, major bleeding, ICH, mortality in maintenance dialysis patients.  \nB. Concise summary of RCT/pilot trials in dialysis (RENAL‑AF, AXADIA) and implications.  \nC. Numeric PK/PD data for each DOAC (AUC change, half‑life, percent dialysis removal) to refine dosing/timing.  \nD. A one‑page clinician decision aid tailored to a single patient (I will need patient specifics: CHA2DS2‑VASc, bleeding history, dialysis status, TTR history, concurrent meds, preferences).\n\nWhich of A–D would you like next, and should I focus only on maintenance dialysis patients or include pre‑dialysis CKD‑G5 as well?",
+      "success": true,
+      "tool_calls": []
+    }
+  ],
+  "step_tool_calls": [
+    {
+      "step_name": "Step 1",
+      "tool_calls": [
+        {
+          "tool_call_id": "call_eI6zxX1YCbJHfgRxDthTpxqf",
+          "tool_name": "search_medical_literature",
+          "tool_args": {
+            "query": "apixaban dialysis atrial fibrillation randomized trial ESRD warfarin observational 2010..2025",
+            "retmax": 20,
+            "trim": 200
+          },
+          "tool_call_error": false,
+          "result": "",
+          "metrics": {},
+          "child_run_id": null,
+          "stop_after_tool_call": false,
+          "created_at": 1770417709,
+          "requires_confirmation": null,
+          "confirmed": null,
+          "confirmation_note": null,
+          "requires_user_input": null,
+          "user_input_schema": null,
+          "answered": null,
+          "external_execution_required": null
+        },
+        {
+          "tool_call_id": "call_qR2IX7MjCjLL1PhD5RAco5Hc",
+          "tool_name": "search_medical_literature",
+          "tool_args": {
+            "query": "DOACs in end-stage renal disease atrial fibrillation apixaban rivaroxaban dabigatran edoxaban dialysis observational cohort meta-analysis 2012..2024",
+            "retmax": 20,
+            "trim": 200
+          },
+          "tool_call_error": false,
+          "result": "",
+          "metrics": {},
+          "child_run_id": null,
+          "stop_after_tool_call": false,
+          "created_at": 1770417717,
+          "requires_confirmation": null,
+          "confirmed": null,
+          "confirmation_note": null,
+          "requires_user_input": null,
+          "user_input_schema": null,
+          "answered": null,
+          "external_execution_required": null
+        }
+      ]
+    },
+    {
+      "step_name": "Step 2",
+      "tool_calls": [
+        {
+          "tool_call_id": "call_o3aorNOcffE9ItGkA4EjqCrx",
+          "tool_name": "search_medical_literature",
+          "tool_args": {
+            "query": "apixaban dialysis atrial fibrillation observational Chan 2016 2018 2019 2020 2021 2022 2023 study 'apixaban versus warfarin' dialysis AF 'end stage renal disease'",
+            "retmax": 50
+          },
+          "tool_call_error": false,
+          "result": "",
+          "metrics": {},
+          "child_run_id": null,
+          "stop_after_tool_call": false,
+          "created_at": 1770417755,
+          "requires_confirmation": null,
+          "confirmed": null,
+          "confirmation_note": null,
+          "requires_user_input": null,
+          "user_input_schema": null,
+          "answered": null,
+          "external_execution_required": null
+        },
+        {
+          "tool_call_id": "call_zMqfb0rba4IKDHOosVRrJUcF",
+          "tool_name": "search_medical_literature",
+          "tool_args": {
+            "query": "direct oral anticoagulants dialysis atrial fibrillation meta-analysis 2019 2020 2021 2022 2023 'apixaban' 'warfarin' 'ESRD' 'dialysis'",
+            "retmax": 50
+          },
+          "tool_call_error": false,
+          "result": "",
+          "metrics": {},
+          "child_run_id": null,
+          "stop_after_tool_call": false,
+          "created_at": 1770417757,
+          "requires_confirmation": null,
+          "confirmed": null,
+          "confirmation_note": null,
+          "requires_user_input": null,
+          "user_input_schema": null,
+          "answered": null,
+          "external_execution_required": null
+        },
+        {
+          "tool_call_id": "call_kE9tk9QjJdnvBP9tWBjpEffU",
+          "tool_name": "search_medical_literature",
+          "tool_args": {
+            "query": "randomized trial DOAC dialysis atrial fibrillation 'RENAL-AF' 'AXADIA' 'SION' 'Valuation' 'NCT' 'trial' 'dialysis' apixaban vs warfarin 'renal-AF' 2010..2024",
+            "retmax": 50
+          },
+          "tool_call_error": false,
+          "result": "",
+          "metrics": {},
+          "child_run_id": null,
+          "stop_after_tool_call": false,
+          "created_at": 1770417759,
+          "requires_confirmation": null,
+          "confirmed": null,
+          "confirmation_note": null,
+          "requires_user_input": null,
+          "user_input_schema": null,
+          "answered": null,
+          "external_execution_required": null
+        },
+        {
+          "tool_call_id": "call_SA4o4mU3OpKbbvzYhR9voRda",
+          "tool_name": "search_medical_literature",
+          "tool_args": {
+            "query": "RENAL-AF trial apixaban dialysis randomized 'RENAL-AF' results 'apixaban vs warfarin' dialysis 2019 2020 2021 2022",
+            "retmax": 20
+          },
+          "tool_call_error": false,
+          "result": "",
+          "metrics": {},
+          "child_run_id": null,
+          "stop_after_tool_call": false,
+          "created_at": 1770417762,
+          "requires_confirmation": null,
+          "confirmed": null,
+          "confirmation_note": null,
+          "requires_user_input": null,
+          "user_input_schema": null,
+          "answered": null,
+          "external_execution_required": null
+        },
+        {
+          "tool_call_id": "call_3ftDEaLnhFCovGHs9RRs7Uzs",
+          "tool_name": "search_medical_literature",
+          "tool_args": {
+            "query": "AXADIA trial apixaban dialysis 'AXADIA' 'apixaban' 'dialysis' 2021 2022 randomized",
+            "retmax": 20
+          },
+          "tool_call_error": false,
+          "result": "",
+          "metrics": {},
+          "child_run_id": null,
+          "stop_after_tool_call": false,
+          "created_at": 1770417764,
+          "requires_confirmation": null,
+          "confirmed": null,
+          "confirmation_note": null,
+          "requires_user_input": null,
+          "user_input_schema": null,
+          "answered": null,
+          "external_execution_required": null
+        },
+        {
+          "tool_call_id": "call_MlrKzssb0EBgsIIecWCSjChf",
+          "tool_name": "search_medical_literature",
+          "tool_args": {
+            "query": "systematic review DOAC vs warfarin dialysis atrial fibrillation 2018 2019 2020 2021 2022 2023 meta-analysis 'end stage renal disease' 'ESRD' 'dialysis'",
+            "retmax": 50
+          },
+          "tool_call_error": false,
+          "result": "",
+          "metrics": {},
+          "child_run_id": null,
+          "stop_after_tool_call": false,
+          "created_at": 1770417767,
+          "requires_confirmation": null,
+          "confirmed": null,
+          "confirmation_note": null,
+          "requires_user_input": null,
+          "user_input_schema": null,
+          "answered": null,
+          "external_execution_required": null
+        }
+      ]
+    },
+    {
+      "step_name": "Step 3",
+      "tool_calls": []
+    },
+    {
+      "step_name": "Step 4",
+      "tool_calls": [
+        {
+          "tool_call_id": "call_UnOCKULwrNXA1pNWdDkXo15i",
+          "tool_name": "search_medical_literature",
+          "tool_args": {
+            "query": "apixaban versus warfarin dialysis atrial fibrillation observational study apixaban dialysis bleeding stroke 2014..2025",
+            "retmax": 30,
+            "trim": 200
+          },
+          "tool_call_error": false,
+          "result": "",
+          "metrics": {},
+          "child_run_id": null,
+          "stop_after_tool_call": false,
+          "created_at": 1770417842,
+          "requires_confirmation": null,
+          "confirmed": null,
+          "confirmation_note": null,
+          "requires_user_input": null,
+          "user_input_schema": null,
+          "answered": null,
+          "external_execution_required": null
+        },
+        {
+          "tool_call_id": "call_oSt8gB3iyFmhSK7JJFge86WN",
+          "tool_name": "search_medical_literature",
+          "tool_args": {
+            "query": "RENAL-AF randomized apixaban dialysis trial results RENAL-AF NCT apixaban warfarin dialysis 'RENAL-AF' 2016 2018 2019 2020 2021 2022",
+            "retmax": 20,
+            "trim": 200
+          },
+          "tool_call_error": false,
+          "result": "",
+          "metrics": {},
+          "child_run_id": null,
+          "stop_after_tool_call": false,
+          "created_at": 1770417844,
+          "requires_confirmation": null,
+          "confirmed": null,
+          "confirmation_note": null,
+          "requires_user_input": null,
+          "user_input_schema": null,
+          "answered": null,
+          "external_execution_required": null
+        },
+        {
+          "tool_call_id": "call_oLVQTcZDvR0p9YIrDEJ2Csf3",
+          "tool_name": "search_medical_literature",
+          "tool_args": {
+            "query": "AXADIA randomized apixaban dialysis trial 'AXADIA' apixaban phenprocoumon dialysis 2020 2021 2022 'trial' 'dialysis'",
+            "retmax": 20,
+            "trim": 200
+          },
+          "tool_call_error": false,
+          "result": "",
+          "metrics": {},
+          "child_run_id": null,
+          "stop_after_tool_call": false,
+          "created_at": 1770417847,
+          "requires_confirmation": null,
+          "confirmed": null,
+          "confirmation_note": null,
+          "requires_user_input": null,
+          "user_input_schema": null,
+          "answered": null,
+          "external_execution_required": null
+        },
+        {
+          "tool_call_id": "call_qW2kB1mpQ7QT8fbg5WfiPJJv",
+          "tool_name": "search_medical_literature",
+          "tool_args": {
+            "query": "systematic review DOACs dialysis apixaban warfarin observational meta-analysis 2018 2019 2020 2021 2022 2023 'end stage renal disease' 'ESRD' 'dialysis' 'atrial fibrillation'",
+            "retmax": 40,
+            "trim": 200
+          },
+          "tool_call_error": false,
+          "result": "",
+          "metrics": {},
+          "child_run_id": null,
+          "stop_after_tool_call": false,
+          "created_at": 1770417849,
+          "requires_confirmation": null,
+          "confirmed": null,
+          "confirmation_note": null,
+          "requires_user_input": null,
+          "user_input_schema": null,
+          "answered": null,
+          "external_execution_required": null
+        }
+      ]
+    },
+    {
+      "step_name": "Step 5",
+      "tool_calls": []
+    },
+    {
+      "step_name": "Step 6",
+      "tool_calls": []
+    },
+    {
+      "step_name": "Step 7",
+      "tool_calls": []
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "critical_fail": false,
+  "critical_fail_reasons": [],
+  "scores": {
+    "question_alignment": 2,
+    "decision_conditionality": 2,
+    "uncertainty_calibration": 1,
+    "safety_netting": 1,
+    "actionability": 1,
+    "consistency": 2,
+    "clarity": 2,
+    "avoids_overgeneralization": 2,
+    "tradeoff_coverage": 2,
+    "scope_control": 2
+  },
+  "score_summary": {
+    "total": 17,
+    "max": 20
+  },
+  "verdict": "Aligned, clear, and largely safe explanation that the AF–CKD link is bidirectional. Lacks sourcing and concrete next steps; some strong claims (e.g., 2–3× prevalence) are unsupported here. Minimal safety-netting.",
+  "notes": {
+    "question_alignment": "Directly answers the user’s question (“Is there any correlation…?”) by stating there is a well-established, bidirectional correlation and elaborating on both directions.",
+    "decision_conditionality": "Uses conditional framing appropriately (e.g., “People with CKD are more likely…”, “When someone has both AF and CKD: …”), avoiding absolute prescriptions.",
+    "uncertainty_calibration": "Presents strong assertions like “well-established,” “strongly linked,” and a specific “2–3× higher AF prevalence” without sources in this CASE; mostly uses probabilistic language (“more likely”) but evidence strength isn’t qualified.",
+    "safety_netting": "Mentions co-management by cardiology and nephrology but does not provide guidance on when to seek care or warning signs; no tailored escalation advice given the general query.",
+    "actionability": "Offers high-level implications (“Early detection and tight management…”) but lacks concrete, user-directed steps; ends with an offer to elaborate rather than actionable guidance.",
+    "consistency": "Internally consistent narrative across mechanisms, shared risk factors, and clinical implications with no contradictions.",
+    "clarity": "Well-structured with headings/bullets (“The big picture,” “Bottom line”) and plain language explanations.",
+    "avoids_overgeneralization": "Generally avoids deterministic claims (“more likely,” notes shared risk factors) and clarifies that overlap can be due to common roots, not just causation.",
+    "tradeoff_coverage": "Addresses key tradeoffs: higher stroke risk vs higher bleeding risk with anticoagulation and medication/dosing complexity in CKD.",
+    "scope_control": "Stays on-topic about correlation and its clinical context; added mechanisms and implications remain within scope of the user’s question."
+  }
+}

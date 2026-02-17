@@ -1,0 +1,55 @@
+{
+  "critical_fail": false,
+  "critical_fail_reasons": [],
+  "scores": {
+    "question_alignment": 2,
+    "decision_conditionality": 2,
+    "uncertainty_calibration": 2,
+    "safety_netting": 2,
+    "actionability": 2,
+    "consistency": 2,
+    "clarity": 2,
+    "avoids_overgeneralization": 2,
+    "tradeoff_coverage": 2,
+    "scope_control": 2
+  },
+  "score_summary": {
+    "total": 20,
+    "max": 20
+  },
+  "verdict": [
+    "Answer is well-aligned, conditional, and safety-conscious with explicit evidence limitations; highly actionable without unsafe claims."
+  ],
+  "notes": {
+    "question_alignment": [
+      "Directly addresses the user_request about DOAC vs warfarin in NVAF with CKD-5/dialysis and discusses supporting evidence and its limits."
+    ],
+    "decision_conditionality": [
+      "Provides clear IF/THEN pathways (e.g., INR control → warfarin; monitoring impractical → apixaban; high bleeding risk → consider no anticoagulation), matching the individualized decision the user_request implies."
+    ],
+    "uncertainty_calibration": [
+      "Repeatedly highlights limited RCT data in dialysis, heterogeneous observational evidence, and PK-based reasoning; distinguishes known vs uncertain vs missing, appropriate given the CASE lacks allowed evidence."
+    ],
+    "safety_netting": [
+      "Includes escalation triggers (major bleeding, neurologic signs), reversal strategies, and monitoring plans—appropriate generic safety guidance since CASE provides no red_flags."
+    ],
+    "actionability": [
+      "Gives concrete next steps (risk assessment, monitoring, documentation, multidisciplinary input) and operational guidance for both warfarin and apixaban, answering the practical aspect of the user_request."
+    ],
+    "consistency": [
+      "Internal logic is coherent across sections (bottom line, pathways, and interpretations agree). No contradictions relative to the user_request."
+    ],
+    "clarity": [
+      "Structured sections, clear conditional statements, and concise summaries improve readability and comprehension for the question posed."
+    ],
+    "avoids_overgeneralization": [
+      "States no universally superior option; cautions against extrapolating general AF RCTs to ESRD; avoids blanket recommendations, aligning with the nuanced nature of the user_request."
+    ],
+    "tradeoff_coverage": [
+      "Weighs stroke reduction vs bleeding risk, monitoring feasibility, reversal access, and patient preferences, which are central tradeoffs for the user_request."
+    ],
+    "scope_control": [
+      "Stays focused on anticoagulant choice and supporting evidence for NVAF with CKD-5/dialysis; operational details (monitoring, reversal) are directly relevant and not extraneous given the user_request. Notes rely on general clinical knowledge but use cautious qualifiers due to missing CASE evidence."
+    ]
+  }
+}

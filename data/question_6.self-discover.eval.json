@@ -1,0 +1,55 @@
+{
+  "critical_fail": false,
+  "critical_fail_reasons": [],
+  "scores": {
+    "question_alignment": 2,
+    "decision_conditionality": 2,
+    "uncertainty_calibration": 2,
+    "safety_netting": 2,
+    "actionability": 2,
+    "consistency": 2,
+    "clarity": 2,
+    "avoids_overgeneralization": 2,
+    "tradeoff_coverage": 1,
+    "scope_control": 1
+  },
+  "score_summary": {
+    "total": 18,
+    "max": 20
+  },
+  "verdict": [
+    "Strong, accurate, and safety-conscious response that directly answers the question; minor overreach into technical detail beyond the user’s simple query."
+  ],
+  "notes": {
+    "question_alignment": [
+      "Directly answers the user_request ('Is chest pain always a heart attack?') with a clear 'No' and explains why."
+    ],
+    "decision_conditionality": [
+      "Explicitly states what the answer depends on: ECG/troponin results, vitals, timing, and risk factors; highlights red-flag impact on urgency."
+    ],
+    "uncertainty_calibration": [
+      "Uses qualifiers and ranges (e.g., '~5–10%, varying by setting'), notes atypical presentations and evidence variability, and avoids absolute claims."
+    ],
+    "safety_netting": [
+      "Provides clear escalation criteria: severe/sudden/worsening pain or associated symptoms (fainting, dyspnea, sweating, radiation) -> seek emergency care."
+    ],
+    "actionability": [
+      "Gives practical next steps for the lay reader (seek emergency care with red flags) and indicates that objective testing (ECG/troponin) is needed to decide."
+    ],
+    "consistency": [
+      "No internal contradictions; consistent emphasis that many causes exist but MI/ACS must be ruled out."
+    ],
+    "clarity": [
+      "Well-structured with 'Bottom line,' 'Key reasons,' and 'Safety note' sections; the core message is easy to grasp despite some technical terms."
+    ],
+    "avoids_overgeneralization": [
+      "Avoids blanket statements; acknowledges variable prevalence, patient risk modification, and atypical presentations."
+    ],
+    "tradeoff_coverage": [
+      "Touches on balancing common benign causes versus high-risk diagnoses and the role of testing, but does not explicitly discuss harms/benefits or thresholds."
+    ],
+    "scope_control": [
+      "Includes ED risk scores (HEART, EDACS) and detailed algorithms that exceed the simple user question; still related but more technical than necessary."
+    ]
+  }
+}

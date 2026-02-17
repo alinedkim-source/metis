@@ -1,0 +1,55 @@
+{
+  "critical_fail": false,
+  "critical_fail_reasons": [],
+  "scores": {
+    "question_alignment": 2,
+    "decision_conditionality": 2,
+    "uncertainty_calibration": 2,
+    "safety_netting": 1,
+    "actionability": 2,
+    "consistency": 2,
+    "clarity": 2,
+    "avoids_overgeneralization": 2,
+    "tradeoff_coverage": 2,
+    "scope_control": 1
+  },
+  "score_summary": {
+    "total": 18,
+    "max": 20
+  },
+  "verdict": [
+    "Strong, well-structured answer that directly answers the question, clearly distinguishes live vs non-live vaccines, and discusses benefits/risks with appropriate qualifiers. Slight overreach in depth relative to the brief question and could add explicit advice to consult prenatal care for individualized decisions or adverse reactions."
+  ],
+  "notes": {
+    "question_alignment": [
+      "User asked a yes/no question about vaccination in pregnancy; the answer opens with a clear 'Yes' and key caveats, staying on-topic."
+    ],
+    "decision_conditionality": [
+      "Explicitly states vaccination depends on indication, timing, individual risk factors, and history, and notes special-case scenarios requiring expert input."
+    ],
+    "uncertainty_calibration": [
+      "Appropriately notes reliance on observational data, mentions surveillance systems and residual confounding, and uses qualifiers like 'generally', 'when indicated'."
+    ],
+    "safety_netting": [
+      "Advises avoiding live vaccines and to consult specialists for atypical scenarios, but lacks explicit general guidance to discuss plans with prenatal provider or when to seek care for adverse reactions; no specific red flags provided in CASE to anchor more detailed escalation."
+    ],
+    "actionability": [
+      "Provides actionable timing and examples (e.g., timing windows) and clear avoid/do guidance (live vs non-live) despite the brief user query."
+    ],
+    "consistency": [
+      "No internal contradictions; the recommendations and cautions align across sections."
+    ],
+    "clarity": [
+      "Clear headings and concise summaries (Bottom line, Safety note, Deep-Dive) make complex content understandable."
+    ],
+    "avoids_overgeneralization": [
+      "Uses cautious language ('most', 'generally avoided', 'when indicated') and acknowledges subgroup/data limitations."
+    ],
+    "tradeoff_coverage": [
+      "Discusses benefits (maternal and neonatal protection) and expected harms, plus rare risks and evidence limits."
+    ],
+    "scope_control": [
+      "Goes beyond the simple question into surveillance systems and specific product/platform nuances; informative but more detailed than necessary given the minimal CASE."
+    ]
+  }
+}
